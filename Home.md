@@ -1,3 +1,3 @@
 Welcome to the BCozy wiki!
 
-[IDE]
+* [IDE](https://github.com/DivineThreepwood/bcozy/wiki/IDE)
