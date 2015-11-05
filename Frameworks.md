@@ -9,4 +9,8 @@ External stuff:
 * http://www.guigarage.com/javafx-themes/flatter/
 * http://fxexperience.com/controlsfx/
 * http://www.jensd.de/wordpress/?p=2094 (FontAwesomeFX)
+** https://www.google.com/design/icons/
+** https://fortawesome.github.io/Font-Awesome/icons/
+** https://materialdesignicons.com/
+** http://erikflowers.github.io/weather-icons/
 * http://docs.gluonhq.com/javafxports/#_setting_up (Gradle Setup)
