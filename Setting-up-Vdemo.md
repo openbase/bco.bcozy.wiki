@@ -24,7 +24,7 @@
 
 * `ssh-copy-id localhost`
 
-* Edit your ~/.config/rsb.conf as follows:
+* Edit your `~/.config/rsb.conf` as follows:
 ```
 [transport.spread]
 host    = localhost
