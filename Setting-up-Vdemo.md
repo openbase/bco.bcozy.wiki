@@ -2,7 +2,7 @@
 
 * Install
   * xterm
-  * tcl, tcllib, tk
+  * tcl, tclx, tcllib, tk
   * screen
 
 * Download itk and iwidgets from http://sourceforge.net/projects/kbskit/files/itk/
@@ -12,3 +12,14 @@
   * In unzipped iwidgets directory
     * `sudo cp -r library /usr/lib/tcllib/iwidgets4.1`
 
+* Use the preset [[sshd_config Preset]] for your `/etc/ssh/sshd_config`
+  * Replace `<PUT_USERNAME_HERE>` with your local username
+
+* `sudo ssh-keygen -A`
+
+* `ssh-keygen`
+  * use empty passphrases
+
+* `sudo systemctl restart sshd`
+
+* `ssh-copy-id localhost`
