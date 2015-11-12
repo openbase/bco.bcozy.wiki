@@ -2,3 +2,4 @@ Welcome to the BCozy wiki!
 
 * [[IDE]]
 * [[Frameworks]]
+* [[Setting up Vdemo]]
