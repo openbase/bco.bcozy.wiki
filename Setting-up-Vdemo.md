@@ -23,3 +23,11 @@
 * `sudo systemctl restart sshd`
 
 * `ssh-copy-id localhost`
+
+* Edit your ~/.config/rsb.conf as follows:
+```
+[transport.spread]
+host    = localhost
+port    = 4803
+enabled = 1
+```
