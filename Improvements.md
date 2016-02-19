@@ -1,0 +1,1 @@
+* allow switching between Fahrenheit and Celsius values for temperatures
