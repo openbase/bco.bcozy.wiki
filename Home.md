@@ -4,5 +4,8 @@ Welcome to the BCozy wiki!
 * [[Frameworks]]
 * [[Setting up Vdemo]]
 
+* [[Implementation]]
+* [[User manual]]
+
 Further Development
 * [[Improvements]]
