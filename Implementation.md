@@ -1,7 +1,7 @@
 # Introduction
 
 # Overall layout
-![Alt text](prototyping/general_layout.svg?raw=false)
+![Alt text](prototyping/complete-layout-main-menu-collapsed.png)
 ## Main Menu
 ### ConnectionPane
 ### LoginPane
