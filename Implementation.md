@@ -1,12 +1,14 @@
 # Introduction
+This documentation provides an overview of the bcozy software and its implementation.
+The program structure, several elements and implementation details are explained to allow a better understanding of the software for future development and enhancements. 
 
 # Overall layout
 The overall layout is structured into at least to different layers and two menu areas as well as other floating elements.
-In the foreground (layer) the menustructures and main control elements are located and in the background the interactive floor plan is shown.
+In the foreground (layer) the menu structures and main control elements are located and in the background the interactive floor plan is shown.
 On the left side one can see the main menu which is expandable to allow as much space as possible for the floor plan to be displayed. The context menu is located on the right side and shows pane elements depended on the actual selection from the floor plan. The pane elements allow to observe current values and adjustment to new values.
 On the top the current time is displayed and at the bottom info messages can be shown, where necessary. Two floating buttons are located in front of the floor plan two allow direct actions and manipulation of the view.
-  
-![](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
+In the background (layer) the floor plane is drawn based on the information provided by a separate software (location registry).
+![Sketch of the overall layout](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
 
 ## Main Menu
 ### ConnectionPane
