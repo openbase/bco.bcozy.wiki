@@ -8,7 +8,10 @@ In the foreground (layer) the menu structures and main control elements are loca
 On the left side one can see the main menu which is expandable to allow as much space as possible for the floor plan to be displayed. The context menu is located on the right side and shows pane elements depended on the actual selection from the floor plan. The pane elements allow to observe current values and adjustment to new values.
 On the top the current time is displayed and at the bottom info messages can be shown, where necessary. Two floating buttons are located in front of the floor plan two allow direct actions and manipulation of the view.
 In the background (layer) the floor plane is drawn based on the information provided by a separate software (location registry).
+
 ![Sketch of the overall layout](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
+
+The main file `BCozy` creates the JavaFX Application and initializes the JavaFX Stage where a StackPane is added to combine the foreground and the background in one layout. Additionally controllers are initialized and the `RemotePool` is created to allow communication with the external applications which provide location, device and user data.
 
 ## Main Menu
 ### ConnectionPane
