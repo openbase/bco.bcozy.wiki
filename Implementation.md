@@ -1,7 +1,7 @@
 # Introduction
 
 # Overall layout
-![Alt text](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
+![](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
 ## Main Menu
 ### ConnectionPane
 ### LoginPane
