@@ -15,7 +15,7 @@ The main file `BCozy` creates the JavaFX Application and initializes the JavaFX 
 
 ## Main Menu
 The main menu is defined in the `MainMenu` class. Its width can be toggled by the floating button at the top. Therefore two different layouts are used and the contents are added during the moment when the width is toggled, to avoid redundant elements in both. This is done in the `maximizeMainMenu` and `minimizeMaiMenu` methods.
-The class also provides Getter-Methods for the various panes which are located within. This allows the distinction of the view and layout of the elements and the control logic in another (controller) class. The panes are described in the following sections. For visual attraction most of the panes extend from the class `PaneElement` which defines a material design style to make all panes look similar in the outer borders.
+The class also provides Getter-Methods for the various panes which are located within. This allows the distinction of the view and layout of the elements and the control logic in another (controller) class. The panes are described in the following sections. For visual attraction most of the panes extend from the class `PaneElement` which defines a material design style to make all panes look similar in the outer borders. The main menu is added to the left position of a BorderPane in the `ForegroundPane` class.
 
 ### ConnectionPane
 The `ConnectionPane` class was developed to allow a graphical representation of the connection status to the database. It is capable of showing incoming and outgoing data, showing an unknown and a fully functional connection status. The methods `connectionEstablished`, `connectionProblem`, `uploadActive` and `downloadActive` allow to trigger the a status change / representation from outside the class.
@@ -39,6 +39,9 @@ To consolidate general application settings the `SettingsPane` provides a vertic
 _The TitledPane should have been replaced by a self developed `CustomTitledPane`. This is due to problems when resizing the application. Since there were problems during development and styling of the `CustomTitledPane` it was not changed yet._
  
 ## Context Menu
+The `ContextMenu` class contains a vertical layout to structure all `DevicePane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
+**TODO: Timo/Andi further structure of the Unit/DevicePanes.**
+
 ### Device Panes
 #### Automatic Generation of Device Panes / Connection to DeviceManager
 ## LocationPane / Floor plan / Background Pane
@@ -46,14 +49,41 @@ _The TitledPane should have been replaced by a self developed `CustomTitledPane`
 ### User Interaction (Dragging, Zooming, ...)
 ### Connection to the LocationManager / Remote Pool
 ## Menu Header
+Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to display the system time in the upper middle of the application screen. The menu header is placed in the top position of a BorderPane which is implemented in the `ForegroundPane` class. 
+
 ## InfoPane / Footer
+The class `InfoPane` is located at the bottom part of the BorderPane in the `ForegroundPane`. It contains no elements which are always visible and it is only used for info messages, especially for mouse-over information and selection hints.
+
 ## Foreground Pane
+The `ForegroundPane` is placed on top of the `BackgroundPane` within a StackPane in the `BCozy` class. As already described above the top, bottom, left and right parts are filled with the menus or informative labels. The center is transparent and allows mouse events to pass through to the `BackgroundPane`. It contains the `CenterPane` which holds some floating controls that are placed within an StackPane and positioned by the alignment options. The upper one allows the user to switch to a fullscreen mode and the lower one opens a self implemented pop-up menu. This menu allows the user to switch between different view modes (for example: temperature heat map, motion detection and general settings). 
+
+_The view modes were not implemented yet but the pop-up menu for switching is still shown though it does not have any function._
 
 # Special topics
 ## Self developed widgets
 ### Color Chooser
 ## Multilanguage support
+One of the important demands from the application was to support multiple languages and provide a simple way to maintain the languages and add new languages without much implementation effort later.
+Therefore the ResourceBundles from Java were used. A languages folder within the resources folder (src>main>resources>languages) contains three property files. The `language.properties` file contains all identifiers for strings which are used in the application. The two files `languages_en_US.properties` and `languages_de_DE.properties` then provide the translations for the specified languages. This way new languages can easily be added by just providing a new language file.
+To be able to update the language during runtime an observer pattern was implemented. The class `LanguageSelection` was created as a singleton and can only be instantiated once. It extends Observable and is part of the Model section of the program. This singleton object now saves the current language selection during runtime and updates all Observers which are registered.
+To be able to implement Observers which can be registered for the language updates, the classes `ObserverButton`, `ObserverLabel` and `ObserverTitledPane` were introduced. They store the language identifier which is the same as in the property files and implements the update-Method which is obligatory for an Observer.
+Additionally the `JPLanguage` class was developed to allow saving and loading of a default language for the application.
+
+_The `JPLanguage` is not fully integrated yet. It may be merged with the `LanguageSelection` class in the future. Currently the available languages are also hardcoded in the settings pane. A more generic way would be to load all available language property files from a specific directory._ 
+
 ## Theme support
+To support an easy way to style the application depended on the user needs CSS Styling has been used as much as possible to define the look and feel of the application.
+JavaFX supports CSS styling and provides ways for loading CSS files or using CSS specifications inline in the normal java code.
+In the `BCozy` class two stylesheets (css files) are added to the scene of the primary stage. This way they are available for all children of the scene which are all the view elements within our application.
+The division of the css files has the following reason: One stylesheet defines the shapes and sizes of all graphical elements of the bcozy program. The other stylesheet defines only the color and perhaps further features as fonts and so on. This way two stylesheets for different look and feels were developed but they only change the colors of the elements. It is always a trade-off between maintainability and flexibility. If one provides all css code in one file, the flexibility is huge but if one has to maintain two complete files it will be very hard to keep all changes synchronous in both files. By dividing the files and allowing the user to change only the parts in which he is actually interested in, maintainability is increased because layout changes regarding size and shape could be made in one central file. 
+Furthermore extracting sizes, shapes, colors, fonts and so on from the java code into the css code helps the developers to focus on their main tasks and allows designers to style the application independently.
+If the theme is changed from within the application, this is done in the settings pane from the main menu. It triggers the static `changeTheme` function in the `BCozy` class which removes the current stylesheet from the scene and applys the new one. This changes the appearance of the application immediately and all is done in the background of the JavaFx framework.
+
+_During development the `light.css` theme was focused. Therefore the `dark.css` theme may be improved in future changes. Additionally just like the language selection the theme selection is also hardcoded in the `SettingsPane`. It would be more generic to load the theme files from a specific repository and dynamically create a list of the available themes._ 
+
 ## Material Design Icons
-## Responsive Design
-## Multi-Device Support
+To allow a scalable and appealing design an external framework was used to integrate material design icons from different sources. FontAwesomeFX 8.6 provides icons from 4 different fonts which are smoothly and arbitrly scalable.
+They have been integrated into a self developed container, the `SVGIcon` class.
+This icons can be used for normal application buttons und labels but they can also be for the various device panes to illustrate their functions. The SVG Icon allows to combine two material design icons into one object by stacking them over one another. One can achieve nice effects if an icon is provided as an outline and as a filled variant this way. Furthermore the `SVGIcon` class offers methods to set and change (animated) the color and even to change the fore/background icon during runtime. 
+
+_The drawback of this solution is that one can only use the icons of the supported fonts by FontAwesomeFX. Even though it is really a nice way to integrate professional icons into an application and offer the opportunity to scale them as much as you need because they are vector based._
