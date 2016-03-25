@@ -14,7 +14,13 @@ In the background (layer) the floor plane is drawn based on the information prov
 The main file `BCozy` creates the JavaFX Application and initializes the JavaFX Stage where a StackPane is added to combine the foreground and the background in one layout. Additionally controllers are initialized and the `RemotePool` is created to allow communication with the external applications which provide location, device and user data.
 
 ## Main Menu
+The main menu is defined in the `MainMenu` class. Its width can be toggled by the floating button at the top. Therefore two different layouts are used and the contents are added during the moment when the width is toggled, to avoid redundant elements in both. This is done in the `maximizeMainMenu` and `minimizeMaiMenu` methods.
+The class also provides Getter-Methods for the various panes which are located within. This allows the distinction of the view and layout of the elements and the control logic in another (controller) class. The panes are described in the following sections.
+
 ### ConnectionPane
+The `ConnectionPane` class was developed to allow a graphical representation of the connection status to the database. It is capable of showing incoming and outgoing data, showing an unknown and a fully functional connection status. The methods `connectionEstablished`, `connectionProblem`, `uploadActive` and `downloadActive` allow to trigger the a status change / representation from outside the class.
+The connection pane is shown see same way for the expanded and for the collapsed main menu. The graphical representation is realized through the combination of different sized `SVGIcon`s in a GridPane Layout.
+
 ### LoginPane
 ### UsersPane
 ### SettingsPane
@@ -37,5 +43,4 @@ The main file `BCozy` creates the JavaFX Application and initializes the JavaFX 
 ## Material Design Icons
 ## Responsive Design
 ## Multi-Device Support
-
 
