@@ -28,8 +28,16 @@ The `LoginPane` class implements the graphical elements for three different stat
 
 _The pane was not connected to further procedures yet. The credential database must be provided from another application and checking which user is currently logged in, must be supported by the other parts of the bcozy application as well to make this useful. Right now the user "Admin" with no password is hardcoded into the application._
 
-### UsersPane
+### AvailableUsersPane
+To show the current states of all residents of the appartment the `AvailableUsersPane` is used. It includes a list of all residents and visualizes if they are at home or on their way and if they are at home what they are doing. Additionally guests can also be represented there but they are only shown if they are at home. For each user a `UserPane` has to be created and the necessary informations should be provided as parameters during instatiation or must be changed with the setter methods afterwards.
+
+_Right now the `AvailableUsersPane` is not fully integrated. A first version of the UserManager has been developed but has to be integrated / connected with the bcozy application. Therefore a dynamic adding and removing of `UserPane`s must be implemented in the `AvailableUsersPane`. Furthermore the collapsed main menu state has not been implemented for the pane yet. It was planned to show a user icon in the collapsed state and a little counter to display how many persons are currently in the appartment._
+
 ### SettingsPane
+To consolidate general application settings the `SettingsPane` provides a vertical layout to which control elements can be added. The vertical layout is embedded in a TitledPane to allow hiding the settings whenever they are not needed. At the moment two drop-down menus provide the option to choose the application language and the application theme. For more details about that have a look at the sections (Special topics > Multilanguage support and Special topics > Theme support).
+
+_The TitledPane should have been replaced by a self developed `CustomTitledPane`. This is due to problems when resizing the application. Since there were problems during development and styling of the `CustomTitledPane` it was not changed yet._
+ 
 ## Context Menu
 ### Device Panes
 #### Automatic Generation of Device Panes / Connection to DeviceManager
