@@ -43,20 +43,21 @@ The `ContextMenu` class contains a vertical layout to structure all `DevicePane`
 **TODO: Timo/Andi further structure of the Unit/DevicePanes.**
 
 ### Device Panes
-The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_). Besides belong to: 
+The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
+ 
 - **AgentPane:** 
-- **AmbientLightPane:** 
+- **AmbientLightPane:** Notification of ambient light power state and color. Regulation of power state and color via saturation/brightness & hue values. 
 - **AppPane:**
-- **BatteryPane:**
-- **BrightnessSensorPane:**
-- **DimmerPane:**
+- **BatteryPane:** Notification of battery state.
+- **BrightnessSensorPane:** Notification of brightness value.
+- **DimmerPane:** Notification of dimmer power state and brightness value. Regulation of power state and brightness value.
 - **LightPane:**
 - **MotionSensorPane:**
 - **PowerConsumptionSensorPane:**
 - **PowerPlugPane:**
 - **ReedSwitchPane:**
 - **RollerShutterPane:**
-- **ScenePane: **
+- **ScenePane:**
 - **SmokeDetectorPane:**
 - **TamperSwitchPane:**
 - **TemperatureControllerPane:**
