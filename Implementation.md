@@ -62,6 +62,12 @@ _The view modes were not implemented yet but the pop-up menu for switching is st
 # Special topics
 ## Self developed widgets
 ### Color Chooser
+To control the ambient light there is an implementation via color Chooser. It is a visualization of the HSV color space with geometric color selectors like illustrated in the image below. On the left side, saturation and brightness are selectable by the circle selector. The implementation of the saturation and brightness area based on the solution with linear gradients. On the right side, the hue value can be set via the rectangle selector. Beginning with a quadratic image. For each coordinate pair the angle value [0..360] is calculated. The angle value itself influences the hue fraction and the hue fraction is the main information to calculate the current color in the interpolation step. The result is a quadratic image with a color interpolation as content. To get a circle, the fitting form is cut via circle shapes.
+
+The advantage of a hue circle compared with a hue bar is a better spatial distribution. In this case both elements have the same size and fit in the widget pane.
+
+![Color Chooser](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorChooser.png)
+
 ## Multilanguage support
 One of the important demands from the application was to support multiple languages and provide a simple way to maintain the languages and add new languages without much implementation effort later.
 Therefore the ResourceBundles from Java were used. A languages folder within the resources folder (src>main>resources>languages) contains three property files. The `language.properties` file contains all identifiers for strings which are used in the application. The two files `languages_en_US.properties` and `languages_de_DE.properties` then provide the translations for the specified languages. This way new languages can easily be added by just providing a new language file.
