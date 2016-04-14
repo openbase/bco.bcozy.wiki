@@ -43,6 +43,25 @@ The `ContextMenu` class contains a vertical layout to structure all `DevicePane`
 **TODO: Timo/Andi further structure of the Unit/DevicePanes.**
 
 ### Device Panes
+The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_). Besides belong to: 
+- **AgentPane:** 
+- **AmbientLightPane:** 
+- **AppPane:**
+- **BatteryPane:**
+- **BrightnessSensorPane:**
+- **DimmerPane:**
+- **LightPane:**
+- **MotionSensorPane:**
+- **PowerConsumptionSensorPane:**
+- **PowerPlugPane:**
+- **ReedSwitchPane:**
+- **RollerShutterPane:**
+- **ScenePane: **
+- **SmokeDetectorPane:**
+- **TamperSwitchPane:**
+- **TemperatureControllerPane:**
+- **TemperatureSensorPane:**
+
 #### Automatic Generation of Device Panes / Connection to DeviceManager
 ## LocationPane / Floor plan / Background Pane
 ### Drawing of the various elements
@@ -61,7 +80,7 @@ _The view modes were not implemented yet but the pop-up menu for switching is st
 
 # Special topics
 ## Self developed widgets
-All implemented widget contents be based on the inheritance of a self developed widget. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
+All implemented widget contents be based on the inheritance of a model from a self developed `widgetPane`. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
 
 The body part can scroll up and down via timeline animations to hide or show more information. A `mouseListener` on the widget head activates the scroll effect by detection of a double click. At this juncture the listener differentiate between double and one click. Latter activates content of the head itself like power on/off. To get an individual widget with the superclass, different widget types can be set. That means for example with/without body part (inclusive scroll effect), with/without reaction by click on the head.
 
