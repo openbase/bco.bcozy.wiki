@@ -44,24 +44,30 @@ The `ContextMenu` class contains a vertical layout to structure all `DevicePane`
 
 ### Device Panes
 The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
- 
-- **AgentPane:** 
-- **AmbientLightPane:** Notification of ambient light power state and color. Regulation of power state and color via saturation/brightness & hue values. 
-- **AppPane:**
-- **BatteryPane:** Notification of battery state.
-- **BrightnessSensorPane:** Notification of brightness value.
-- **DimmerPane:** Notification of dimmer power state and brightness value. Regulation of power state and brightness value.
-- **LightPane:**
-- **MotionSensorPane:**
-- **PowerConsumptionSensorPane:**
-- **PowerPlugPane:**
-- **ReedSwitchPane:**
-- **RollerShutterPane:**
-- **ScenePane:**
-- **SmokeDetectorPane:**
-- **TamperSwitchPane:**
-- **TemperatureControllerPane:**
-- **TemperatureSensorPane:**
+
+The main structure is a combination of a head part and a body part, in which the body is optional. The small head is used for orientation in a long list of the same devices. Furthermore it shows the important informations, short and tight, of the device. At this juncture all heads of the device panes have the same layout.
+
+<img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/devicePaneHeadExamples.png" width="400">
+
+Device pane | Notification of | Regulation of
+--- | --- | ---
+AgentPane | power state | power state
+AmbientLightPane | power state, color | power state, color via saturation/brightness & hue
+AppPane | power state | power state
+BatteryPane | battery state | -
+BrightnessSensorPane | brightness state & value | -
+DimmerPane | powers state, brightness value | power state, brightness value
+LightPane | power state | power state
+MotionSensorPane | motion state | -
+PowerConsumptionSensorPane | state, current consumption, total consumption, current voltage | -
+PowerPlugPane | power state | power state
+ReedSwitchPane | contact state | -
+RollerShutterPane | height state | open, close, gradual height
+ScenePane | power state | power state
+SmokeDetectorPane | smoke & alarm state | -
+TamperSwitchPane | tamper state | -
+TemperatureControllerPane | actual & target temperature | target temperature
+TemperatureSensorPane | temperature state and value | -
 
 #### Automatic Generation of Device Panes / Connection to DeviceManager
 ## LocationPane / Floor plan / Background Pane
@@ -90,7 +96,7 @@ To control the ambient light there is an implementation via color Chooser. It is
 
 The advantage of a hue circle compared with a hue bar is a better spatial distribution. In this case both elements have the same size and fit in the widget pane.
 
-![Color Chooser](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorChooser.png)
+<img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorChooser.png" width="400">
 
 ## Multilanguage support
 One of the important demands from the application was to support multiple languages and provide a simple way to maintain the languages and add new languages without much implementation effort later.
