@@ -45,9 +45,13 @@ The `ContextMenu` class contains a vertical layout to structure all `DevicePane`
 ### Device Panes
 The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
 
-The main structure is a combination of a head part and a body part, in which the body is optional. The small head is used for orientation in a long list of the same devices. Furthermore it shows the important informations, short and tight, of the device. At this juncture all heads of the device panes have the same layout.
+The main structure is a combination of a head part and a body part, in which the body is optional. The small head is used for orientation in a long list of the same devices. Furthermore it shows the important informations, short and tight, of the device. At this juncture all heads of the device panes have the same layout (`borderPane`). On the left side of the pane a `gridPane` is placed. Each device has at least an individual icon for visualization the current state. Optional the `gridPane` has a second symbol, some text or rather an information value. The `gridPane` itself holds a `toolTip` with text about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the head pane the device name is set. On the right side an optional toggle switch can be used to in-/activate the device. Examples of the different heads are shown in the image below.
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/devicePaneHeadExamples.png" width="400">
+
+The second part, the body part, is used to show more information and, if possible, to adjust the device. By double clicking on the head pane the system scrolls the body pane up or down. That means more details about the device are not visible by default, so that the user has a better overview above the list of devices. The content is specified to the individual device. For example the ambient light have two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption device has a information textfield. 
+
+The table below shows all implemented device panes with information about the visible informations and the settings, which can be regulated.
 
 Device pane | Notification of | Regulation of
 --- | --- | ---
@@ -87,7 +91,7 @@ _The view modes were not implemented yet but the pop-up menu for switching is st
 
 # Special topics
 ## Self developed widgets
-All implemented widget contents be based on the inheritance of a model from a self developed `widgetPane`. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
+All implemented widget contents be based on the inheritance of a model from a self developed `widgetPane` class. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
 
 The body part can scroll up and down via timeline animations to hide or show more information. A `mouseListener` on the widget head activates the scroll effect by detection of a double click. At this juncture the listener differentiate between double and one click. Latter activates content of the head itself like power on/off. To get an individual widget with the superclass, different widget types can be set. That means for example with/without body part (inclusive scroll effect), with/without reaction by click on the head.
 
