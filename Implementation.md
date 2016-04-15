@@ -40,7 +40,9 @@ _The TitledPane should have been replaced by a self developed `CustomTitledPane`
  
 ## Context Menu
 The `ContextMenu` class contains a vertical layout to structure all `DevicePane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
-**TODO: Timo/Andi further structure of the Unit/DevicePanes.**
+**TODO: Timo/(Andi) further structure of the Unit/(DevicePanes).**
+
+The device panes or rather the widgets have all a basic structure. They are explained in the next chapter.
 
 ### Device Panes
 The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
