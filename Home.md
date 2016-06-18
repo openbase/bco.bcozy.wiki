@@ -1,5 +1,5 @@
 ## BCozy Wiki
-[![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=master)](https://travis-ci.org/openbase/bco.bcozy.svg?branch=master)
+[![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=master)](https://travis-ci.org/openbase/bco.bcozy?branch=master)
 
 ### Maven Artifact
 ```xml
