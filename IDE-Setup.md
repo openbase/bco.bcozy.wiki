@@ -7,18 +7,13 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
 ```xml
 <?xml version="1.0"?>
 <settings>
+<!-- ... -->
 	<profiles>
-	    <profile>
-	        <id>openbase</id>
-	        <properties>
-				<downloadJavadocs>true</downloadJavadocs>
-				<downloadSources>true</downloadSources>
-			</properties>
 	    </profile>
         <profile>
             <id>sonatype</id>
             <activation>
-                <activeByDefault>false</activeByDefault>
+                <activeByDefault>true</activeByDefault>
             </activation>
             <repositories>
                 <repository>
@@ -36,8 +31,6 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
             </repositories>
         </profile>		-->
 	</profiles>
-	<activeProfiles>
-		<activeProfile>openbase</activeProfile>
-	</activeProfiles>
+<!-- ... -->
 </settings>
 ```
