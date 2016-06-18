@@ -1,7 +1,7 @@
 Welcome to the BCozy wiki!
 
 Development topics:
-* [[IDE]]
+* [[IDE Setup]]
 * [[Frameworks]]
 * [[Setting up Vdemo]]
 
