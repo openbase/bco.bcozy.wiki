@@ -1,5 +1,3 @@
-# Welcome to the BCozy wiki!
-
 ### Maven Artifact
 ```xml
 <dependency>
