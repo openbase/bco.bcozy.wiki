@@ -5,7 +5,7 @@
 <dependency>
     <groupId>org.openbase.bco</groupId>
     <artifactId>bcozy</artifactId>
-    <version><!--check latest release at central maven server--></version>
+    <version>0.2.3-SNAPSHOT</version>
 </dependency>
 ```
 
