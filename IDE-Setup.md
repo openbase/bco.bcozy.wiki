@@ -29,7 +29,7 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
                     </snapshots>
                 </repository>
             </repositories>
-        </profile>		-->
+        </profile>		
 	</profiles>
 <!-- ... -->
 </settings>
