@@ -1,11 +1,11 @@
 # IDE Setup
 
-## Maven Repositories
+## Dependency Management
 
-All dependencies are deployed at central mavens and will be downloaded without any specific configuration.
-In case you want to build a bcozy snapshot release and this release depends on further snapshot releases you have to add the following public repository to you global maven setting file.
+Bcozy is using the maven toolchain. All dependencies are deployed at the central maven repositories and will be downloaded without any specific configuration for stable releases. In case you want to build a bcozy snapshot release and this release depends on further snapshots you have to add the following public repository configuration to you global maven setting file.
 
-`<?xml version="1.0"?>
+``
+<?xml version="1.0"?>
 <settings>
 	<profiles>
 	    <profile>
@@ -41,6 +41,7 @@ In case you want to build a bcozy snapshot release and this release depends on f
 		<activeProfile>openbase</activeProfile>
 	</activeProfiles>
 
-</settings>`
+</settings>
+``
 
 
