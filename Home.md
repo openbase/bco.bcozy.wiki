@@ -1,3 +1,5 @@
+# BCozy Wiki
+
 ### Maven Artifact
 ```xml
 <dependency>
