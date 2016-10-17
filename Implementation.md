@@ -92,7 +92,7 @@ The `ForegroundPane` is placed on top of the `BackgroundPane` within a StackPane
 _The view modes were not implemented yet but the pop-up menu for switching is still shown though it does not have any function._
 
 # Special topics
-The bcozy software includes some special features. On the one hand they offer the user the possibility to individualize the graphical user interface. On the other hand they supports the user by controlling the devices and allow a continuity for a good survey of this interface.
+The bcozy software includes some special features. On the one hand they offer the user the possibility to individualize the graphical user interface. On the other hand they supports the user by controlling the units and allow a continuity for a good survey of this interface.
 ## Self developed widgets
 All implemented widget contents be based on the inheritance of a model from a self developed `widgetPane` class. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
 
