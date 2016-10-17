@@ -42,20 +42,20 @@ _The TitledPane should have been replaced by a self developed `CustomTitledPane`
 The `ContextMenu` class contains a vertical layout to structure all `DevicePane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
 **TODO: Timo/(Andi) further structure of the Unit/(DevicePanes).**
 
-The device panes or rather the widgets have all a basic structure. They are explained in the next chapter.
+The unit panes or rather the widgets have all a basic structure. They are explained in the next chapter.
 
-### Device Panes
-The bcozy software includes different `DevicePanes`, which are the control units to monitor the hardware devices. Each `DevicePane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
+### Unit Panes
+The bcozy software includes different `UnitPanes`, which are the control units to monitor the hardware devices. Each `UnitPane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
 
-The main structure is a combination of two panes,a head part and a body part. Depending on the individual uni itself, the body pane is optional. The small head is used for orientation in a long list of same devices. Furthermore it shows the important informations, short and tight, of the device. At this juncture all heads of the device panes have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization the current state. Optional, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the head pane the individual device name is set. On the right side an optional toggle switch can be used to in-/activate the device. Examples of the different heads are shown in the image below.
+The main structure is a combination of two panes,a head part and a body part. Depending on the individual unit itself, the body pane is optional. The small head is used for orientation in a long list of same units. Furthermore it shows the important informations, short and tight, of the unit. At this juncture all heads of the unit panes have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization the current state. Optional, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the head pane the individual unit name is set. On the right side an optional toggle switch can be used to in-/activate the unit. Examples of the different heads are shown in the image below.
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/devicePaneHeadExamples.png" width="400">
 
-The second pane, the body part, is used to show more information and, if possible, to adjust the device. By double clicking on the head pane the system scrolls the body pane up or down. By default, the head pane is visible only and thereby the user has a better overview above the list of devices. The content in both panes are specified to the individual device. For example the ambient light has two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption device has a information textfield. 
+The second pane, the body part, is used to show more information and, if possible, to adjust the unit. By double clicking on the head pane the system scrolls the body pane up or down. By default, the head pane is visible only and thereby the user has a better overview above the list of devices. The content in both panes are specified to the individual device. For example the ambient light has two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
 
-The table below shows all implemented device panes with information about the visible informations and the settings, which can be regulated.
+The table below shows all implemented unit panes with information about the visible informations and the settings, which can be regulated.
 
-Device pane | Notification of | Regulation of
+Unit pane | Notification of | Regulation of
 --- | --- | ---
 AgentPane | power state | power state
 AmbientLightPane | power state, color | power state, color via saturation/brightness & hue
@@ -75,7 +75,7 @@ TamperSwitchPane | tamper state | -
 TemperatureControllerPane | actual & target temperature | target temperature
 TemperatureSensorPane | temperature state and value | -
 
-#### Automatic Generation of Device Panes / Connection to DeviceManager
+#### Automatic Generation of Unit Panes / Connection to DeviceManager
 ## LocationPane / Floor plan / Background Pane
 ### Drawing of the various elements
 ### User Interaction (Dragging, Zooming, ...)
