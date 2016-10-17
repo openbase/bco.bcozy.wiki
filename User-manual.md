@@ -21,7 +21,9 @@ A simple double click expands/unrolls the unit, assumed there are additional inf
 The central pane (upside) of the unit is the main information component. In a short outlook an associated icon, the unit name and a current state presentation are given. If the unit has an active interaction (e.g. lamp), the state can be manipulate via the interface (e.g. switch button).
 In the case of connection problems or similar, the states of the units can't be displayed and are shown as interrogation point.
 
-## Secondary function
+## Secondary function - sub pane
+The sub pane (underside) of the unit provides secondary informations and or control elements. At this juncture only some units have secondary function or rather a sub pane. So, don't worry, if a unit can't be expand.
+Units with optional interaction are e.g. _colorable light_ and _temperature controller_. They allow the color manipulation and the adjustement of the current temperature.
 
 # Info bar
 ## What iiiiis it good for
