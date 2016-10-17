@@ -39,8 +39,8 @@ To consolidate general application settings the `SettingsPane` provides a vertic
 _The TitledPane should have been replaced by a self developed `CustomTitledPane`. This is due to problems when resizing the application. Since there were problems during development and styling of the `CustomTitledPane` it was not changed yet._
  
 ## Context Menu
-The `ContextMenu` class contains a vertical layout to structure all `DevicePane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
-**TODO: Timo/(Andi) further structure of the Unit/(DevicePanes).**
+The `ContextMenu` class contains a vertical layout to structure all `UnitPane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
+**TODO: Timo further structure of the Unit/(UnitPanes).**
 
 The unit panes or rather the widgets have all a basic structure. They are explained in the next chapter.
 
@@ -51,7 +51,7 @@ The main structure is a combination of two panes,a head part and a body part. De
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/devicePaneHeadExamples.png" width="400">
 
-The second pane, the body part, is used to show more information and, if possible, to adjust the unit. By double clicking on the head pane the system scrolls the body pane up or down. By default, the head pane is visible only and thereby the user has a better overview above the list of devices. The content in both panes are specified to the individual device. For example the ambient light has two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
+The second pane, the body part, is used to show more information and, if possible, to adjust the unit. By double clicking on the head pane the system scrolls the body pane up or down. By default, the head pane is visible only and thereby the user has a better overview above the list of units. The content in both panes are specified to the individual unit. For example the ambient light has two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
 
 The table below shows all implemented unit panes with information about the visible informations and the settings, which can be regulated.
 
