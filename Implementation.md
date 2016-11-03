@@ -76,10 +76,21 @@ TemperatureControllerPane | actual & target temperature | target temperature
 TemperatureSensorPane | temperature state and value | -
 
 #### Automatic Generation of Unit Panes / Connection to DeviceManager
+
 ## LocationPane / Floor plan / Background Pane
+
+The background of the BCozy windows consists of the `LocationPane` which is responsible for the visualization of the floor plan. The following diagram shows the dependencies between the main class, the `LocationController`,  the `RemotePool`, the `LocationPane` and its underlying objects.
+
+![Class Diagram of the LocationPane](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/class_diagram_location.png)
+
+The `LocationController` gets instanced by the main class and is responsible for retrieving the needed data fo the remotePool via its methods `fetchLocations()` and `fetchConnections()`. These methods will use the remotePool to get access to the required remotes and then fetch and transform all coordinates from every location and every connection. Afterwards the locations and connection will be passed over to the `LocationPane` by the use of its methods `addLocation(...)` and `addConnection(...)`.
+The `LocationController` uses the Observer pattern in order to get notified every time when a change in the data of the `LocationRegistry` is detected. In this case all of the current data will be discarded and fetched once again.
+
+The `LocationPane` owns three HashMaps which consists of every polygon object that needs to be drawn. When a Location or a Connection is added to the Pane, a corresponding polygon gets created according to the type of the location/connection and afterwards added to one of the HashMaps. A LocationPolygon can either be created as a `TilePolygon`, a `RegionPolygon` or a `ZonePolygon`, while the possible variants of a `ConnectionPolygon` are `DoorPolygon`, `PassagePolygon` and `WindowPolygon`.
+
 ### Drawing of the various elements
 ### User Interaction (Dragging, Zooming, ...)
-### Connection to the LocationManager / Remote Pool
+
 ## Menu Header
 Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to display the system time in the upper middle of the application screen. The menu header is placed in the top position of a BorderPane which is implemented in the `ForegroundPane` class. 
 
