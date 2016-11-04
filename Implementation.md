@@ -88,7 +88,11 @@ The `LocationController` uses the Observer pattern in order to get notified ever
 
 The `LocationPane` owns three HashMaps which consists of every polygon object that needs to be drawn. When a Location or a Connection is added to the Pane, a corresponding polygon gets created according to the type of the location/connection and afterwards added to one of the HashMaps. A LocationPolygon can either be created as a `TilePolygon`, a `RegionPolygon` or a `ZonePolygon`, while the possible variants of a `ConnectionPolygon` are `DoorPolygon`, `PassagePolygon` and `WindowPolygon`.
 
+The abstract classes `LocationPolygon` and `ConnectionPolygon` are subclasses of `AbstractPolygon` which is abstract aswell and furthermore implements the interface `Colorable`. This makes sure that every polygon that is drawn onto the LocationPane implementes the capabilty of having a primary and a secondary color which can be changed dynamically, depending on the current status of the location/connection. E.g. a window that is open can be drawn in a different color than a window that is not.
+
 ### Drawing of the various elements
+
+
 ### User Interaction (Dragging, Zooming, ...)
 
 ## Menu Header
