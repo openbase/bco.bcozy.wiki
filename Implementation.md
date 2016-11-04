@@ -90,8 +90,11 @@ The `LocationPane` owns three HashMaps which consists of every polygon object th
 
 The abstract classes `LocationPolygon` and `ConnectionPolygon` are subclasses of `AbstractPolygon` which is abstract aswell and furthermore implements the interface `Colorable`. This makes sure that every polygon that is drawn onto the LocationPane implementes the capabilty of having a primary and a secondary color which can be changed dynamically, depending on the current status of the location/connection. E.g. a window that is open can be drawn in a different color than a window that is not.
 
-### Drawing of the various elements
+### Shape substracting
 
+Since all of the polygons consists of transparent elements in order to match the groundplan-like design, they can not simply be drawn on top of each other. E.g. if a `DoorPolygon` is drawn on top of two `TilePolygon`s the Tiles walls would not be erased in the area of the door, while there is in fact no solid wall. In order to cope with this problem the shape of every tile gets modified whenever a new connection is added to the LocationPane.
+
+To do so, the method `addCuttingShape(...)` from the `LocationPolygon` class gets called with the shape of the connection as the parameter. In the following the connection shape gets subtracted from the current location shape via `Path.subtract(...)` and set as the new cutting shape via `setClip(...)`.
 
 ### User Interaction (Dragging, Zooming, ...)
 
