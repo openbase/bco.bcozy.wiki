@@ -98,6 +98,10 @@ To do so, the method `addCuttingShape(...)` from the `LocationPolygon` class get
 
 ### User Interaction (Dragging, Zooming, ...)
 
+* Dragging (BackgroundPane, setOnMouseDragged)
+* Zooming (Background Pane, setOnScroll)
+* AutoFocus (Animated) (LocationPane)
+
 ## Menu Header
 Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to display the system time in the upper middle of the application screen. The menu header is placed in the top position of a BorderPane which is implemented in the `ForegroundPane` class. 
 
