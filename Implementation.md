@@ -103,9 +103,11 @@ To do so, the method `addCuttingShape(...)` from the `LocationPolygon` class get
 
 ### User Interaction (Dragging, Zooming, ...)
 
-* Dragging (BackgroundPane, setOnMouseDragged)
-* Zooming (Background Pane, setOnScroll)
-* AutoFocus (Animated) (LocationPane)
+To allow the user to interact with the background pane via dragging, the `setOnMousePressed(...)` method is used together with `setOnMouseDragged(...)`. Whenever a mouse click is detected on the background pane, the coordinates of the mouse are stored. If the mouse gets dragged afterwards, the location pane gets translated according to the difference between the saved and the current mouse coordinates.
+
+The interaction of zooming is achieved by making use of the `setOnScroll(...)` method. A certain scale factor gets calculated according to the direction of the scroll and afterwards applied to the location pane via its `setScaleX(...)` and `setScaleY(...)` methods. In order to apply the zoom towards the current center of the screen, the scale factor also gets applied to the translation values of the location pane.
+
+When the user performs a double click into a specific tile or region, the location pane performs a smooth transition towards this location, which means that scaling and translation factor will be adjusted in a continious matter. A `ParallelTransistion` is used to achieve this. Multiple transitions can be added to the `ParallelTransition` which will then be executed in parallel. In this case a `ScaleTransistion` and a `TranslateTransition` are calculated and afterwards executed together via the `play()` method.
 
 ## Menu Header
 Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to display the system time in the upper middle of the application screen. The menu header is placed in the top position of a BorderPane which is implemented in the `ForegroundPane` class. 
