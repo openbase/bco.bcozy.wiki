@@ -2,6 +2,11 @@
 This documentation provides an overview of the bcozy software and its implementation.
 The program structure, several elements and implementation details are explained to allow a better understanding of the software for future development and enhancements. 
 
+The following image displays a full class diagram of every class that is implemented.
+
+[ ![Complete Class Diagram](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/class_diagram_full.png)]
+(https://raw.githubusercontent.com/openbase/bco.bcozy/master/prototyping/class_diagram_full.png)
+
 # Overall layout
 The overall layout is structured into at least to different layers and two menu areas as well as other floating elements.
 In the foreground (layer) the menu structures and main control elements are located and in the background the interactive floor plan is shown.
