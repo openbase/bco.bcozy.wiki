@@ -10,6 +10,8 @@ The GUI is separated into three main parts. Additional to these there are small 
 The main part of the GUI is the room plan that is located in the middle of the screen. Actual it is covering the whole interface, so it seems that the two menus on the left and on the right side are floating on top of it. These two menus are the main menu on the left side and the Unit-control menu on the right side. 
 The GUI is designed to be controlled by a mouse or by a simple touchscreen interface. Therefor most of the actions are click based and do not require a keyboard.
 
+![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
+
 # Location navigation
 The biggest part of the GUI is the room plan. Once it is loaded the current plan is shown as a 2D map of the environment. Different aspects of the plan are visualized in different shapes and grey shades. Solid walls consist of a bright white border and are painted in a bright grey. Windows that are placed within walls are slightly cross-striped with different grey tones. Doors that can be opened have the same background color as a room and have hatched outlines. Areas within a room are highlighted with a slightly brighter grey.
 
@@ -23,18 +25,31 @@ The first element of the menu shows the connection state to the database and the
 Underneath the user login screen is placed to log in with your account. This screen is followed by the user control where all logged in users of the apartment are shown with their current state of action.
 At the bottom of the menu there is a small settings area to change the language or the theme. 
 
-## Connection state icon
-To visualise the current state of connection two different icons are shown. These icons stand for ‘connected’, ‘connection problems’. Additional to these, little arrows pointing up or down are shown to visualize whether data is send or received. 
+![Main menu expanded view](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_main_menu_expanded.png) ![Main menu retracted view](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_main_menu_retracted.png)
 
+## Connection state icon
+To visualise the current state of connection two different icons are shown. These icons stand for ‘connected’, ‘connection problems’. Additional to these, little arrows pointing up or down are shown to visualize whether data is send or received.
+ 
+![Connection state icons](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_connection_icons.png)
 
 ## How to log in as a user 
-To log in as a user you must first on the login button placed in the login area. Afterwards a common login screen is visible where the username and password must be typed in. Afterwards click on the login button. If you want to cancel the login process just click on the cancel button. If you want to log out the current user click on the logout button. 
+To log in as a user you must first on the login button placed in the login area. Afterwards a common login screen is visible where the username and password must be typed in. Afterwards click on the login button. If you want to cancel the login process just click on the back button in the top right corner. If you want to log out the current user click on the logout button. 
+
+![Login button](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_1.png) 
+
+![Login interface ](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_2.png) 
+
+![Logged in view](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_3.png)
 
 ## How to switch a theme
 To switch the theme to another defined theme you must click on the theme pull down menu and just select the theme that should be active. 
 
+![Switch theme menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_3.png)
+
 ## How to switch the language
 To switch the language to another defined language you must click on the theme pull down menu and just select the language that should be active.
+
+![Switch language menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_2.png)
 
 # Unit-Conrol
 To interact with the smart home system, the right menu should be used. In this menu all current available units can be found to get information about the current state or to manipulate the smart home. In the following an explanation on how to interact with the units and which information the units are given.
