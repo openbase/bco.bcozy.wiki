@@ -1,29 +1,54 @@
 # Introduction
+This documentation provides a guide on how to interact with the graphical user interface. The different menus and interaction interfaces are described.
 
-# Description of GUI layers
+# Start of the program
+On the start-up of BCozy the connection to the database and all the remotes for the units are initialized. While this progress an overlay is shown that tells in which state of the start-up routine the program currently is. 
+After successfully initializing BCozy the GUI with its elements should be visible and a floorplan might be loaded into the view. 
+
+# Description of GUI Elements
+The GUI is separated into three main parts. Additional to these there are small bars on top and on the bottom of the interface. The upper bar is to show the current time to the user and the lower bar to show some extra information that is explained in the info bar chapter.
+The main part of the GUI is the room plan that is located in the middle of the screen. Actual it is covering the whole interface, so it seems that the two menus on the left and on the right side are floating on top of it. These two menus are the main menu on the left side and the Unit-control menu on the right side. 
+The GUI is designed to be controlled by a mouse or by a simple touchscreen interface. Therefor most of the actions are click based and do not require a keyboard.
 
 # Location navigation
+The biggest part of the GUI is the room plan. Once it is loaded the current plan is shown as a 2D map of the environment. Different aspects of the plan are visualized in different shapes and grey shades. Solid walls consist of a bright white border and are painted in a bright grey. Windows that are placed within walls are slightly cross-striped with different grey tones. Doors that can be opened have the same background color as a room and have hatched outlines. Areas within a room are highlighted with a slightly brighter grey.
+
 ## Room plan interaction
+There are several ways to interact with the room plan. Single rooms can be marked by a simple click on them. After a room is selected it is possible to also click on one of its areas within the room to select. There is a visible feedback while you hover with the pointer over a room or area to visualize which one you are about to click.
+The whole floor plan can be moved by simple actions. First there is the option to zoom in and out of the plan by simply using the scroll wheel of the mouse input or by using the equivalent touch gesture. To move the plan to a certain direction you have to click and hold on a point of the plan and just drag it over the surface. There is also the option to automatically centre and zoom into a room or a certain area by double-clicking on it. A double-click outside the floor plan adjusts the view to the complete view again.
 
 # Left menu (Control(-Center?))
+On the left side of the interface the main menu is placed. The menu has two different appearances. These are the expanded standard view where every element is fully shown and the retracted view where just the connection icon is still visible to have a wider view of the floor plan.
+The first element of the menu shows the connection state to the database and the apartment. 
+Underneath the user login screen is placed to log in with your account. This screen is followed by the user control where all logged in users of the apartment are shown with their current state of action.
+At the bottom of the menu there is a small settings area to change the language or the theme. 
+
+## Connection state icon
+
+## How to log in as a user 
+To log in as a user you must first on the login button placed in the login area. Afterwards a common login screen is visible where the username and password must be typed in. Afterwards click on the login button. If you want to cancel the login process just click on the cancel button. If you want to log out the current user click on the logout button. 
+
 ## How to switch a theme
+To switch the theme to another defined theme you must click on the theme pull down menu and just select the theme that should be active. 
+
 ## How to switch the language
+To switch the language to another defined language you must click on the theme pull down menu and just select the language that should be active.
 
 # Unit-Conrol
-To interact with the smart home system, the right menu should be used. In this menu all current available units can be found to get informations or to manipulate the smart home. In the following an explanation how to interact with the units and which informations the units are given.
+To interact with the smart home system, the right menu should be used. In this menu all current available units can be found to get information about the current state or to manipulate the smart home. In the following an explanation on how to interact with the units and which information the units are given.
 
 ## Interaction with units
 The current selection of units is based on the marked location or, if unmarked, the whole environment. The units itself are grouped by types like _battery_ or _colorable light_. A single click extends a list of all units of the same type.
-To de-/activate a selected unit, a single further click at the unit should be done. Some units are no control units but units with measurements. In this case they have passive informations only and no direct interaction possibility, like sensors (motion, battery, ...).
-A simple double click expands/unrolls the unit, assumed there are additional informations. In the expanded mode the unit offers two interaction panes (passive/active), which are explained in the following.
+To de-/activate a selected unit, a single further click at the unit should be done. Some units are no control units but units with measurements. In this case they have passive information only and no direct interaction possibility, like sensors (motion, battery, ...).
+A simple double click expands/unrolls the unit, assumed there are additional information. In the expanded mode the unit offers two interaction panes (passive/active), which are explained in the following.
 
 ## Central pane
-The central pane (upside) of the unit is the main information component. In a short outlook an associated icon, the unit name and a current state presentation are given. If the unit has an active interaction (e.g. lamp), the state can be manipulate via the interface (e.g. switch button).
+The central pane (upside) of the unit is the main information component. In a short outlook an associated icon, the unit name and a current state presentation are given. If the unit has an active interaction (e.g. lamp), the state can be manipulated via the interface (e.g. switch button).
 In the case of connection problems or similar, the states of the units can't be displayed and are shown as interrogation points.
 
 ## Sub pane
-The sub pane (underside) of the unit provides secondary informations and or control elements. At this juncture only some units have secondary function or rather a sub pane. So, don't worry, if a unit can't be expand.
-Units with optional interaction are e.g. _colorable light_ and _temperature controller_. They allow the color manipulation and the adjustement of the current temperature.
+The sub pane (underside) of the unit provides secondary information and/or control elements. At this juncture only some units have secondary function or rather a sub pane. So, don't worry, if a unit can't be expand.
+Units with optional interaction are e.g. _colorable light_ and _temperature controller_. They allow the color manipulation and the adjustment of the current temperature.
 
 # Info bar
-## What iiiiis it good for
+The info bar at the bottom of the GUI is showing live information of objects that the user is pointing at with the mouse arrow. For example the name of a room or an area is shown if you hover above it. 
