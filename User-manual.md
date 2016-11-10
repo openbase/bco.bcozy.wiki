@@ -24,7 +24,7 @@ Underneath the user login screen is placed to log in with your account. This scr
 At the bottom of the menu there is a small settings area to change the language or the theme. 
 
 ## Connection state icon
-To visualise the current state of connection two different icons are shown. These icons stand for ‘connected’, ‘connection problems’. Additionally to these, little arrows pointing up or down are shown to visualize whether data is send or received. 
+To visualise the current state of connection two different icons are shown. These icons stand for ‘connected’, ‘connection problems’. Additional to these, little arrows pointing up or down are shown to visualize whether data is send or received. 
 
 
 ## How to log in as a user 
