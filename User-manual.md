@@ -24,6 +24,8 @@ Underneath the user login screen is placed to log in with your account. This scr
 At the bottom of the menu there is a small settings area to change the language or the theme. 
 
 ## Connection state icon
+To visualise the current state of connection two different icons are shown. These icons stand for ‘connected’, ‘connection problems’. Additionally to these, little arrows pointing up or down are shown to visualize whether data is send or received. 
+
 
 ## How to log in as a user 
 To log in as a user you must first on the login button placed in the login area. Afterwards a common login screen is visible where the username and password must be typed in. Afterwards click on the login button. If you want to cancel the login process just click on the cancel button. If you want to log out the current user click on the logout button. 
