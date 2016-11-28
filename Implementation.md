@@ -44,7 +44,7 @@ To consolidate general application settings the `SettingsPane` provides a vertic
 _The TitledPane should have been replaced by a self developed `CustomTitledPane`. This is due to problems when resizing the application. Since there were problems during development and styling of the `CustomTitledPane` it was not changed yet._
  
 ## Context Menu
-The `ContextMenu` class contains a vertical layout to structure all `UnitPane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
+The `ContextMenu` class contains a vertical layout to structure all `UnitPane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden vertical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
 
 The unit panes or rather the widgets have all a basic structure. They are explained in the next chapter.
 
@@ -130,13 +130,14 @@ _The view modes were not implemented yet but the pop-up menu for switching is st
 
 # Special topics
 The bcozy software includes some special features. On the one hand they offer the user the possibility to individualize the graphical user interface. On the other hand they supports the user by controlling the units and allow a continuity for a good survey of this interface.
+
 ## Self developed widgets
-All implemented widget contents be based on the inheritance of a model from a self developed `widgetPane` class. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout be geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
+All implemented widget contents are based on the inheritance of a model from a self developed `widgetPane` class. It creates a `VBox` with a `BorderPane` as head part and a `Pane` as body part. The layout is geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Head and body get the content of the specific widget type and can be designed to the own requirements. 
 
 The body part can scroll up and down via timeline animations to hide or show more information. A `mouseListener` on the widget head activates the scroll effect by detection of a double click. At this juncture the listener differentiate between double and one click. Latter activates content of the head itself like power on/off. To get an individual widget with the superclass, different widget types can be set. That means for example with/without body part (inclusive scroll effect), with/without reaction by click on the head.
 
 ### Color Chooser
-To control the ambient light there is an implementation via color Chooser. It is a visualization of the HSV color space with geometric color selectors like illustrated in the image below. On the left side, saturation and brightness are selectable by the circle selector. The implementation of the saturation and brightness area be based on the solution with linear gradients. On the right side, the hue value can be set via the rectangle selector. Beginning with a quadratic image. For each coordinate pair the angle value [0..360] is calculated. The angle value itself influences the hue fraction and the hue fraction is the main information to calculate the current color in the interpolation step. The result is a quadratic image with a color interpolation as content. To get a circle, the fitting form is cut via circle shapes.
+To control the ambient light there is an implementation via color Chooser. It is a visualization of the HSV color space with geometric color selectors like illustrated in the image below. On the left side, saturation and brightness are selectable by the circle selector. The implementation of the saturation and brightness area is based on the solution with linear gradients. On the right side, the hue value can be set via the rectangle selector. Beginning with a quadratic image. For each coordinate pair the angle value [0..360] is calculated. The angle value itself influences the hue fraction and the hue fraction is the main information to calculate the current color in the interpolation step. The result is a quadratic image with a color interpolation as content. To get a circle, the fitting form is cut via circle shapes.
 
 The advantage of a hue circle compared with a hue bar is a better spatial distribution. In this case both elements have the same size and fit in the widget pane.
 
