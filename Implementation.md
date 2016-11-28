@@ -45,14 +45,13 @@ _The TitledPane should have been replaced by a self developed `CustomTitledPane`
  
 ## Context Menu
 The `ContextMenu` class contains a vertical layout to structure all `UnitPane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden verical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
-**TODO: Timo further structure of the Unit/(UnitPanes).**
 
 The unit panes or rather the widgets have all a basic structure. They are explained in the next chapter.
 
 ### Unit Panes
 The bcozy software includes different `UnitPanes`, which are the control units to monitor the hardware devices. Each `UnitPane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
 
-The main structure is a combination of two panes,a head part and a body part. Depending on the individual unit itself, the body pane is optional. The small head is used for orientation in a long list of same units. Furthermore it shows the important informations, short and tight, of the unit. At this juncture all heads of the unit panes have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization the current state. Optional, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the head pane the individual unit name is set. On the right side an optional toggle switch can be used to in-/activate the unit. Examples of the different heads are shown in the images below.
+The main structure is a combination of two panes, a head part and a body part. Depending on the individual unit itself, the body pane is optional. The small head is used for orientation in a long list of same units. Furthermore it shows the important informations, short and tight, of the unit. At this juncture all heads of the unit panes have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization the current state. Optional, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the head pane the individual unit name is set. On the right side an optional toggle switch can be used to in-/activate the unit. Examples of the different heads are shown in the images below.
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/battery.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/brigthnessSensor.png" width="400">
