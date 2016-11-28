@@ -56,7 +56,7 @@ The main structure is a combination of two panes,a head part and a body part. De
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/battery.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/brightnessSensor.png" width="400">
-<img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorarblelight.png" width="400">
+<img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorablelight.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/motionSensor.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/powerConsumption.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/powerSwitch.png" width="400">
