@@ -8,10 +8,10 @@ The following image displays a full class diagram of every class that is impleme
 (https://raw.githubusercontent.com/openbase/bco.bcozy/master/prototyping/class_diagram_full.png)
 
 # Overall layout
-The overall layout is structured into at least to different layers and two menu areas as well as other floating elements.
+The overall layout is structured into at least two different layers and two menu areas as well as other floating elements.
 In the foreground (layer) the menu structures and main control elements are located and in the background the interactive floor plan is shown.
 On the left side one can see the main menu which is expandable to allow as much space as possible for the floor plan to be displayed. The context menu is located on the right side and shows pane elements depended on the actual selection from the floor plan. The pane elements allow to observe current values and adjustment to new values.
-On the top the current time is displayed and at the bottom info messages can be shown, where necessary. Two floating buttons are located in front of the floor plan two allow direct actions and manipulation of the view.
+On the top the current time is displayed and at the bottom info messages can be shown, when necessary. Two floating buttons are located in front of the floor plan two allow direct actions and manipulation of the view.
 In the background (layer) the floor plane is drawn based on the information provided by a separate software (location registry).
 
 ![Sketch of the overall layout](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
@@ -23,8 +23,8 @@ The main menu is defined in the `MainMenu` class. Its width can be toggled by th
 The class also provides Getter-Methods for the various panes which are located within. This allows the distinction of the view and layout of the elements and the control logic in another (controller) class. The panes are described in the following sections. For visual attraction most of the panes extend from the class `PaneElement` which defines a material design style to make all panes look similar in the outer borders. The main menu is added to the left position of a BorderPane in the `ForegroundPane` class.
 
 ### ConnectionPane
-The `ConnectionPane` class was developed to allow a graphical representation of the connection status to the database. It is capable of showing incoming and outgoing data, showing an unknown and a fully functional connection status. The methods `connectionEstablished`, `connectionProblem`, `uploadActive` and `downloadActive` allow to trigger the a status change / representation from outside the class.
-The connection pane is shown see same way for the expanded and for the collapsed main menu. The graphical representation is realized through the combination of different sized `SVGIcon`s in a GridPane Layout.
+The `ConnectionPane` class was developed to allow a graphical representation of the connection status to the database. It is capable of showing incoming and outgoing data, showing an unknown and a fully functional connection status. The methods `connectionEstablished`, `connectionProblem`, `uploadActive` and `downloadActive` allow to trigger a status change / representation from outside the class.
+The connection pane is shown the same way for the expanded and for the collapsed main menu. The graphical representation is realized through the combination of different sized `SVGIcon`s in a GridPane Layout.
 
 _At the moment the functionalities are not connected to the `RemotePool` so the connection status is not shown yet. It has to be figured out which is the best way to check the connection status during runtime and request of data must trigger the upload method as well as receiving data should trigger the download method._
 
@@ -34,7 +34,7 @@ The `LoginPane` class implements the graphical elements for three different stat
 _The pane was not connected to further procedures yet. The credential database must be provided from another application and checking which user is currently logged in, must be supported by the other parts of the bcozy application as well to make this useful. Right now the user "Admin" with no password is hardcoded into the application._
 
 ### AvailableUsersPane
-To show the current states of all residents of the appartment the `AvailableUsersPane` is used. It includes a list of all residents and visualizes if they are at home or on their way and if they are at home what they are doing. Additionally guests can also be represented there but they are only shown if they are at home. For each user a `UserPane` has to be created and the necessary informations should be provided as parameters during instatiation or must be changed with the setter methods afterwards.
+To show the current states of all residents of the appartment the `AvailableUsersPane` is used. It includes a list of all residents and visualizes if they are at home or on their way and, if they are at home, what they are doing. Additionally guests can also be represented there but they are only shown if they are at home. For each user a `UserPane` has to be created and the necessary informations should be provided as parameters during instantiation or must be changed with the setter methods afterwards.
 
 _Right now the `AvailableUsersPane` is not fully integrated. A first version of the UserManager has been developed but has to be integrated / connected with the bcozy application. Therefore a dynamic adding and removing of `UserPane`s must be implemented in the `AvailableUsersPane`. Furthermore the collapsed main menu state has not been implemented for the pane yet. It was planned to show a user icon in the collapsed state and a little counter to display how many persons are currently in the appartment._
 
@@ -46,12 +46,12 @@ _The TitledPane should have been replaced by a self developed `CustomTitledPane`
 ## Context Menu
 The `ContextMenu` class contains a vertical layout to structure all `UnitPane` instances in there. These instances are grouped in `TitledPaneContainers` to consolidate panes for the same functions. A hidden vertical scrollbar (realized with a HiddenSidesPane from the ControlsFX framework) allows a discreet scrolling and avoids distraction if it is not needed.
 
-The unit panes or rather the widgets have all a basic structure. They are explained in the next chapter.
+The unit panes or rather the widgets all have a basic structure. They are explained in the next chapter.
 
 ### Unit Panes
-The bcozy software includes different `UnitPanes`, which are the control units to monitor the hardware devices. Each `UnitPane` is an own class with the self developed `widgetPane` as model (explanation in chapter _Self developed widgets_).
+The bcozy software includes different `UnitPanes`, which are the control units to monitor the hardware devices. Each `UnitPane` is an own class with the self developed `widgetPane` as a model (explanation in chapter _Self developed widgets_).
 
-The main structure is a combination of two panes, a central pane and a sub pane. Depending on the individual unit itself, the sub pane is optional. The central pane is used for orientation in a long list of same units. Furthermore it shows the important informations, short and tight, of the unit. At this juncture all central panes of the units have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization the current state. Optional, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the present language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the central pane the individual unit name is set. On the right side an optional toggle switch can be used to de-/activate the unit. Examples of the different central panes are shown in the images below.
+The main structure is a combination of two panes, a central pane and a sub pane. Depending on the individual unit itself, the sub pane is optional. The central pane is used for orientation in a long list of same units. Furthermore it shows the important informations, short and tight, of the unit. At this juncture all central panes of the units have the same layout (`borderPane`). On the left side of the borderPane a `gridPane` is placed. Each unit has at least an individual icon for visualization of the current state. Optionally, the gridPane has a second symbol (some text or rather an information value). Additionally the gridPane holds a `toolTip` with information about the current state. The text is bound to the current chosen language and works via the `languageSelection`, which is explained in the chapter below. In the middle of the central pane the individual unit name is set. On the right side an optional toggle switch can be used to de-/activate the unit. Examples of the different central panes are shown in the images below.
 
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/battery.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/brigthnessSensor.png" width="400">
@@ -64,7 +64,7 @@ The main structure is a combination of two panes, a central pane and a sub pane.
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/temperatureController.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/temperatureSensor.png" width="400">
 
-The second pane, the sub pane, is used to show more information and, if possible, to adjust the unit. By double clicking on the central pane the system scrolls the sub pane up or down. By default, the central pane is visible only and thereby the user has a better overview above the list of units. The content in both panes are specified to the individual unit. For example the ambient light has two selector areas for color choosing, the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
+The second pane, the sub pane, is used to show more information and, if possible, to adjust the unit. By double clicking on the central pane the system scrolls the sub pane up or down. By default, the central pane is visible only and thereby the user has a better overview above the list of units. The content in both panes are specified to the individual unit. For example the ambient light has two selection areas for color choosing and the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
 
 The table below shows all implemented unit panes with information about the visible informations and the settings, which can be regulated.
 
@@ -92,18 +92,18 @@ TemperatureSensorPane | temperature state and value | -
 
 ## LocationPane / Floor plan / Background Pane
 
-The background of the BCozy windows consists of the `LocationPane` which is responsible for the visualization of the floor plan. The following diagram shows the dependencies between the main class, the `LocationController`,  the `RemotePool`, the `LocationPane` and its underlying objects.
+The background of the graphical BCozy interface consists of the `LocationPane` which is responsible for the visualization of the floor plan. The following diagram shows the dependencies between the main class, the `LocationController`,  the `RemotePool`, the `LocationPane` and its underlying objects.
 
 ![Class Diagram of the LocationPane](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/class_diagram_location.png)
 
-The `LocationController` gets instanced by the main class and is responsible for retrieving the needed data fo the remotePool via its methods `fetchLocations()` and `fetchConnections()`. These methods will use the remotePool to get access to the required remotes and then fetch and transform all coordinates from every location and every connection. Afterwards the locations and connection will be passed over to the `LocationPane` by the use of its methods `addLocation(...)` and `addConnection(...)`.
+The `LocationController` is instanced by the main class and is responsible for retrieving the needed data from the remotePool via its methods `fetchLocations()` and `fetchConnections()`. These methods will use the remotePool to get access to the required remotes and then fetch and transform all coordinates from every location and every connection. Afterwards the locations and connection will be passed over to the `LocationPane` by the use of its methods `addLocation(...)` and `addConnection(...)`.
 The `LocationController` uses the Observer pattern in order to get notified every time when a change in the data of the `LocationRegistry` is detected. In this case all of the current data will be discarded and fetched once again.
 
 The `LocationPane` owns three HashMaps which consists of every polygon object that needs to be drawn. When a Location or a Connection is added to the Pane, a corresponding polygon gets created according to the type of the location/connection and afterwards added to one of the HashMaps. A LocationPolygon can either be created as a `TilePolygon`, a `RegionPolygon` or a `ZonePolygon`, while the possible variants of a `ConnectionPolygon` are `DoorPolygon`, `PassagePolygon` and `WindowPolygon`.
 
-The abstract classes `LocationPolygon` and `ConnectionPolygon` are subclasses of `AbstractPolygon` which is abstract aswell and furthermore implements the interface `Colorable`. This makes sure that every polygon that is drawn onto the LocationPane implementes the capabilty of having a primary and a secondary color which can be changed dynamically, depending on the current status of the location/connection. E.g. a window that is open can be drawn in a different color than a window that is not.
+The abstract classes `LocationPolygon` and `ConnectionPolygon` are subclasses of `AbstractPolygon` which is abstract as well and furthermore implements the interface `Colorable`. This makes sure that every polygon that is drawn onto the LocationPane implements the capability of having a primary and a secondary color which can be changed dynamically, depending on the current status of the location/connection. E.g. a window that is open can be drawn in a different color than a window that is not.
 
-### Shape substracting
+### Shape subtracting
 
 Since all of the polygons consists of transparent elements in order to match the groundplan-like design, they can not simply be drawn on top of each other. E.g. if a `DoorPolygon` is drawn on top of two `TilePolygon`s the Tiles walls would not be erased in the area of the door, while there is in fact no solid wall. In order to cope with this problem the shape of every tile gets modified whenever a new connection is added to the LocationPane.
 
@@ -115,7 +115,7 @@ To allow the user to interact with the background pane via dragging, the `setOnM
 
 The interaction of zooming is achieved by making use of the `setOnScroll(...)` method. A certain scale factor gets calculated according to the direction of the scroll and afterwards applied to the location pane via its `setScaleX(...)` and `setScaleY(...)` methods. In order to apply the zoom towards the current center of the screen, the scale factor also gets applied to the translation values of the location pane.
 
-When the user performs a double click into a specific tile or region, the location pane performs a smooth transition towards this location, which means that scaling and translation factor will be adjusted in a continious matter. A `ParallelTransistion` is used to achieve this. Multiple transitions can be added to the `ParallelTransition` which will then be executed in parallel. In this case a `ScaleTransistion` and a `TranslateTransition` are calculated and afterwards executed together via the `play()` method.
+When the user performs a double click into a specific tile or region, the location pane performs a smooth transition towards this location, which means that scaling and translation factor will be adjusted in a continuous matter. A `ParallelTransistion` is used to achieve this. Multiple transitions can be added to the `ParallelTransition` which will then be executed in parallel. In this case a `ScaleTransistion` and a `TranslateTransition` are calculated and afterwards executed together via the `play()` method.
 
 ## Menu Header
 Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to display the system time in the upper middle of the application screen. The menu header is placed in the top position of a BorderPane which is implemented in the `ForegroundPane` class. 
@@ -124,12 +124,12 @@ Currently the `MenuHeader` class only holds an instance of the `ClockLabel` to d
 The class `InfoPane` is located at the bottom part of the BorderPane in the `ForegroundPane`. It contains no elements which are always visible and it is only used for info messages, especially for mouse-over information and selection hints.
 
 ## Foreground Pane
-The `ForegroundPane` is placed on top of the `BackgroundPane` within a StackPane in the `BCozy` class. As already described above the top, bottom, left and right parts are filled with the menus or informative labels. The center is transparent and allows mouse events to pass through to the `BackgroundPane`. It contains the `CenterPane` which holds some floating controls that are placed within an StackPane and positioned by the alignment options. The upper one allows the user to switch to a fullscreen mode and the lower one opens a self implemented pop-up menu. This menu allows the user to switch between different view modes (for example: temperature heat map, motion detection and general settings). 
+The `ForegroundPane` is placed on top of the `BackgroundPane` within a StackPane in the `BCozy` class. As already described above, the top, bottom, left and right parts are filled with the menus or informative labels. The center is transparent and allows mouse events to pass through to the `BackgroundPane`. It contains the `CenterPane` which holds some floating controls that are placed within an StackPane and positioned by the alignment options. The upper one allows the user to switch to a fullscreen mode and the lower one opens a self implemented pop-up menu. This menu allows the user to switch between different view modes (for example: temperature heat map, motion detection and general settings). 
 
-_The view modes were not implemented yet but the pop-up menu for switching is still shown though it does not have any function._
+_The view modes were not implemented yet but the pop-up menu for switching is still shown even though it does not have any function._
 
 # Special topics
-The bcozy software includes some special features. On the one hand they offer the user the possibility to individualize the graphical user interface. On the other hand they supports the user by controlling the units and allow a continuity for a good survey of this interface.
+The bcozy software includes some special features. On the one hand it offers the user the possibility to individualize the graphical user interface. On the other hand it supports the user by controlling the units and allows a continuity for a good overview of this interface.
 
 ## Self developed widgets
 All implemented widget contents are based on the inheritance of a model from a self developed `widgetPane` class. It creates a `VBox` with a `BorderPane` as central pane and a `Pane` as sub pane. The layout is geared to the `TitledPane` of JavaFx, but this own implementation has the advantage to be full representable. Central and sub panes get the content of the specific widget type and can be designed to the own requirements. 
@@ -144,7 +144,7 @@ The advantage of a hue circle compared with a hue bar is a better spatial distri
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/colorChooser.png" width="400">
 
 ## Multilanguage support
-One of the important demands from the application was to support multiple languages and provide a simple way to maintain the languages and add new languages without much implementation effort later.
+One of the important demands for the application, was to support multiple languages and provide a simple way to maintain the languages and add new languages without much implementation effort later.
 Therefore the ResourceBundles from Java were used. A languages folder within the resources folder (src>main>resources>languages) contains three property files. The `language.properties` file contains all identifiers for strings which are used in the application. The two files `languages_en_US.properties` and `languages_de_DE.properties` then provide the translations for the specified languages. This way new languages can easily be added by just providing a new language file.
 To be able to update the language during runtime an observer pattern was implemented. The class `LanguageSelection` was created as a singleton and can only be instantiated once. It extends Observable and is part of the Model section of the program. This singleton object now saves the current language selection during runtime and updates all Observers which are registered.
 To be able to implement Observers which can be registered for the language updates, the classes `ObserverButton`, `ObserverLabel` and `ObserverTitledPane` were introduced. They store the language identifier which is the same as in the property files and implements the update-Method which is obligatory for an Observer.
@@ -155,7 +155,7 @@ _The `JPLanguage` is not fully integrated yet. It may be merged with the `Langua
 ## Theme support
 To support an easy way to style the application depended on the user needs CSS Styling has been used as much as possible to define the look and feel of the application.
 JavaFX supports CSS styling and provides ways for loading CSS files or using CSS specifications inline in the normal java code.
-In the `BCozy` class two stylesheets (css files) are added to the scene of the primary stage. This way they are available for all children of the scene which are all the view elements within our application.
+In the `BCozy` class, two stylesheets (css files) are added to the scene of the primary stage. This way they are available for all children of the scene which are all the view elements within our application.
 The division of the css files has the following reason: One stylesheet defines the shapes and sizes of all graphical elements of the bcozy program. The other stylesheet defines only the color and perhaps further features as fonts and so on. This way two stylesheets for different look and feels were developed but they only change the colors of the elements. It is always a trade-off between maintainability and flexibility. If one provides all css code in one file, the flexibility is huge but if one has to maintain two complete files it will be very hard to keep all changes synchronous in both files. By dividing the files and allowing the user to change only the parts in which he is actually interested in, maintainability is increased because layout changes regarding size and shape could be made in one central file. 
 Furthermore extracting sizes, shapes, colors, fonts and so on from the java code into the css code helps the developers to focus on their main tasks and allows designers to style the application independently.
 If the theme is changed from within the application, this is done in the settings pane from the main menu. It triggers the static `changeTheme` function in the `BCozy` class which removes the current stylesheet from the scene and applys the new one. This changes the appearance of the application immediately and all is done in the background of the JavaFx framework.
@@ -163,8 +163,8 @@ If the theme is changed from within the application, this is done in the setting
 _During development the `light.css` theme was focused. Therefore the `dark.css` theme may be improved in future changes. Additionally just like the language selection the theme selection is also hardcoded in the `SettingsPane`. It would be more generic to load the theme files from a specific repository and dynamically create a list of the available themes._ 
 
 ## Material Design Icons
-To allow a scalable and appealing design an external framework was used to integrate material design icons from different sources. FontAwesomeFX 8.6 provides icons from 4 different fonts which are smoothly and arbitrly scalable.
+To allow a scalable and appealing design an external framework was used to integrate material design icons from different sources. FontAwesomeFX 8.6 provides icons from 4 different fonts which are smoothly and arbitrarily scalable.
 They have been integrated into a self developed container, the `SVGIcon` class.
-This icons can be used for normal application buttons und labels but they can also be for the various device panes to illustrate their functions. The SVG Icon allows to combine two material design icons into one object by stacking them over one another. One can achieve nice effects if an icon is provided as an outline and as a filled variant this way. Furthermore the `SVGIcon` class offers methods to set and change (animated) the color and even to change the fore/background icon during runtime. 
+These icons can be used for normal application buttons and labels but they can also be for the various device panes to illustrate their functions. The `SVGIcon` allows to combine two material design icons into one object by stacking them above one another. One can achieve nice effects if an icon is provided as an outline and as a filled variant this way. Furthermore the `SVGIcon` class offers methods to set and change (animated) the color and even to change the fore/background icon during runtime. 
 
 _The drawback of this solution is that one can only use the icons of the supported fonts by FontAwesomeFX. Even though it is really a nice way to integrate professional icons into an application and offer the opportunity to scale them as much as you need because they are vector based._
