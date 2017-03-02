@@ -16,7 +16,7 @@ In the background (layer) the floor plane is drawn based on the information prov
 
 ![Sketch of the overall layout](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/general_layout.png)
 
-The main file `BCozy` creates the JavaFX Application and initializes the JavaFX Stage where a StackPane is added to combine the foreground and the background in one layout. Additionally controllers are initialized and the `RemotePool` is created to allow communication with the external applications which provide location, device and user data.
+The main file `bcozy` creates the JavaFX Application and initializes the JavaFX Stage where a StackPane is added to combine the foreground and the background in one layout. Additionally controllers are initialized and the `RemotePool` is created to allow communication with the external applications which provide location, device and user data.
 
 ## Main Menu
 The main menu is defined in the `MainMenu` class. Its width can be toggled by the floating button at the top. Therefore two different layouts are used and the contents are added during the moment when the width is toggled, to avoid redundant elements in both. This is done in the `maximizeMainMenu` and `minimizeMaiMenu` methods.
