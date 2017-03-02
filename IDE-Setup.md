@@ -33,3 +33,15 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
 <!-- ... -->
 </settings>
 ```
+
+## RSB Config to Support local development
+
+* Edit your `~/.config/rsb.conf` as follows:
+```
+[transport.spread]
+    enabled = 1
+    host    = localhost
+
+[transport.socket]
+    enabled = 0
+```
