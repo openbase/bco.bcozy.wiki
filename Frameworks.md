@@ -1,5 +1,11 @@
 # A list of frameworks we used for BCozy
 
+## Libraries from openBase
+
+* [JPS](https://github.com/openbase/jps)
+* [JUL](https://github.com/openbase/jul)
+* [BCO](http://basecubeone.org)
+
 ## Libraries from Citec (University of Bielefeld)
 
 * RST http://docs.cor-lab.de//rst-manual/0.15/html/data-types.html
