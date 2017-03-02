@@ -1,3 +1,5 @@
+![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
+
 ## BCozy Wiki
 [![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=master)](https://travis-ci.org/openbase/bco.bcozy?branch=master)
 [![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.bcozy?branch=latest-stable)
@@ -11,18 +13,15 @@
 </dependency>
 ```
 
-![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
-
-
-## Documentation
+### Documentation
 * [[User Manual]]
 
-## Development Topics
+### Development Topics
 * [[Developer Manual]]
 * [[IDE Setup]]
 * [[Frameworks]]
 
-## Contribution
+### Contribution
 * Feel free to report [new Issues](https://github.com/openbase/bco.bcozy/issues/new)!
 * If you are developer and you want to contribute to BCozy
     * Fork BCozy apply your features or fixes and create pull requests.
