@@ -13,6 +13,8 @@
 ## Documentation
 * [[User Manual]]
 
+![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
+
 ## Development Topics
 * [[Developer Manual]]
 * [[IDE Setup]]
