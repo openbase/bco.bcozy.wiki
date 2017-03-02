@@ -19,7 +19,7 @@
 * [[Frameworks]]
 
 ## Contribution
-* Feel free to report new Issues!
+* [Feel free to report new Issues!](https://github.com/openbase/bco.bcozy/issues/new)
 * If you are developer and you want to contribute to BCozy
     * Fork BCozy apply your features or fixes and create pull requests
     * For long term contribution just apply for an openbase membership via support@openbase.org
