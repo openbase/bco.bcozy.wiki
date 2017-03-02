@@ -1,1 +1,0 @@
-[BaseCubeOne](http://basecubeone.org)
