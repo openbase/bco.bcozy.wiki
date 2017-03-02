@@ -1,4 +1,4 @@
-# A list of frameworks we used in the BCozy project
+# A list of frameworks we used for BCozy
 
 ## Libraries from Citec (University of Bielefeld)
 
