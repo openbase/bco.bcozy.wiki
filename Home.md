@@ -17,7 +17,6 @@
 * [[Developer Manual]]
 * [[IDE Setup]]
 * [[Frameworks]]
-* [[Setting up Vdemo]]
 
 ## Contribution
 * Feel free to report new Issues!
