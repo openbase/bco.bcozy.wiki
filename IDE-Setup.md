@@ -34,7 +34,7 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
 </settings>
 ```
 
-## RSB Config to Support local development
+## RSB Config to support local development
 
 * Edit your `~/.config/rsb.conf` as follows:
 ```
