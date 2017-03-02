@@ -10,11 +10,11 @@
     <version>[0.2,0.3-SNAPSHOT)</version>
 </dependency>
 ```
-## Program description
-* [[Implementation]]
-* [[User manual]]
+## Documentation
+* [[User Manual]]
 
 ## Development topics
+* [[Developer Manual]]
 * [[IDE Setup]]
 * [[Frameworks]]
 * [[Setting up Vdemo]]
