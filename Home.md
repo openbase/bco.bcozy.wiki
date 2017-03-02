@@ -2,8 +2,6 @@
 [![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=master)](https://travis-ci.org/openbase/bco.bcozy?branch=master)
 [![Build Status](https://travis-ci.org/openbase/bco.bcozy.svg?branch=latest-stable)](https://travis-ci.org/openbase/bco.bcozy?branch=latest-stable)
 
-![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
-
 ### Maven Artifact
 ```xml
 <dependency>
@@ -12,6 +10,10 @@
     <version>[0.2,0.3-SNAPSHOT)</version>
 </dependency>
 ```
+
+![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
+
+
 ## Documentation
 * [[User Manual]]
 
