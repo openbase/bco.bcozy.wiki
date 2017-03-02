@@ -13,7 +13,7 @@
 ## Documentation
 * [[User Manual]]
 
-## Development topics
+## Development Topics
 * [[Developer Manual]]
 * [[IDE Setup]]
 * [[Frameworks]]
