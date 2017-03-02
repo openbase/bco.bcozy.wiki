@@ -64,14 +64,14 @@ The main structure is a combination of two panes, a central pane and a sub pane.
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/temperatureController.png" width="400">
 <img src="https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/temperatureSensor.png" width="400">
 
-The second pane, the sub pane, is used to show more information and, if possible, to adjust the unit. By double clicking on the central pane the system scrolls the sub pane up or down. By default, the central pane is visible only and thereby the user has a better overview above the list of units. The content in both panes are specified to the individual unit. For example the ambient light has two selection areas for color choosing and the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
+The second pane, the sub pane, is used to show more information and, if possible, to adjust the unit. By double clicking on the central pane the system scrolls the sub pane up or down. By default, the central pane is visible only and thereby the user has a better overview above the list of units. The content in both panes are specified to the individual unit. For example the colorable light has two selection areas for color choosing and the dimmer light has a slider for the brightness and the power consumption unit has a information textfield. 
 
 The table below shows all implemented unit panes with information about the visible informations and the settings, which can be regulated.
 
 Unit pane | Notification of | Regulation of
 --- | --- | ---
 AgentPane | power state | power state
-AmbientLightPane | power state, color | power state, color via saturation/brightness & hue
+ColorableLightPane | power state, color | power state, color via saturation/brightness & hue
 AppPane | power state | power state
 BatteryPane | battery state | -
 BrightnessSensorPane | brightness state & value | -
@@ -137,7 +137,7 @@ All implemented widget contents are based on the inheritance of a model from a s
 The sub pane can scroll up and down via timeline animations to hide or show more information. A `mouseListener` on the widget head activates the scroll effect by detection of a double click. At this juncture the listener differentiate between double and single click. Latter activates content of the head itself like power on/off. To get an individual widget with the superclass, different widget types can be set. That means for example with/without sub pane (inclusive scroll effect), with/without reaction via click on the central pane.
 
 ### Color Chooser
-To control the ambient light there is an implementation via color Chooser. It is a visualization of the HSV color space with geometric color selectors like illustrated in the image below. On the left side, saturation and brightness are selectable by the circle selector. The implementation of the saturation and brightness area is based on the solution with linear gradients. On the right side, the hue value can be set via the rectangle selector. Beginning with a quadratic image. For each coordinate pair the angle value [0..360] is calculated. The angle value itself influences the hue fraction and the hue fraction is the main information to calculate the current color in the interpolation step. The result is a quadratic image with a color interpolation as content. To get a circle, the fitting form is cut via circle shapes.
+To control the colorable light there is an implementation via color Chooser. It is a visualization of the HSV color space with geometric color selectors like illustrated in the image below. On the left side, saturation and brightness are selectable by the circle selector. The implementation of the saturation and brightness area is based on the solution with linear gradients. On the right side, the hue value can be set via the rectangle selector. Beginning with a quadratic image. For each coordinate pair the angle value [0..360] is calculated. The angle value itself influences the hue fraction and the hue fraction is the main information to calculate the current color in the interpolation step. The result is a quadratic image with a color interpolation as content. To get a circle, the fitting form is cut via circle shapes.
 
 The advantage of a hue circle compared with a hue bar is a better spatial distribution. In this case both elements have the same size and fit in the widget pane.
 
