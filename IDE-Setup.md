@@ -1,6 +1,6 @@
 # IDE Setup
 
-## Dependency Management
+## Development Dependency Management
 
 Bcozy is using the maven toolchain. All dependencies are deployed at the central maven repositories and will be downloaded without any specific configuration for stable releases. In case you want to build a bcozy snapshot release and this release depends on further snapshots you have to add the following public repository configuration to you global maven setting file.
 
