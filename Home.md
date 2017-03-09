@@ -10,7 +10,7 @@
 <dependency>
     <groupId>org.openbase.bco</groupId>
     <artifactId>bcozy</artifactId>
-    <version>[0.2,0.3-SNAPSHOT)</version>
+    <version>[1.3,1.4-SNAPSHOT)</version>
 </dependency>
 ```
 
