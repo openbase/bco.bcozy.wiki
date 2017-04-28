@@ -1,6 +1,6 @@
 # A list of frameworks we used for BCozy
 
-## Libraries from openBase
+## Libraries from openbase
 
 * JPS https://github.com/openbase/jps
     * A command-line argument parser and application property management framework.
