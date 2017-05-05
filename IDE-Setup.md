@@ -19,7 +19,7 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
         <profile>
             <id>sonatype</id>
             <activation>
-                <activeByDefault>false</activeByDefault>
+                <activeByDefault>true</activeByDefault>
             </activation>
             <repositories>
                 <repository>
