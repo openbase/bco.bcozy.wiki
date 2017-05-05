@@ -8,11 +8,18 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
 <?xml version="1.0"?>
 <settings>
 <!-- ... -->
-	<profiles>
+    <profiles>
+        <profile>
+            <id>openbase</id>
+            <properties>
+                <downloadJavadocs>true</downloadJavadocs>
+                <downloadSources>true</downloadSources>
+            </properties>
+        </profile>
         <profile>
             <id>sonatype</id>
             <activation>
-                <activeByDefault>true</activeByDefault>
+                <activeByDefault>false</activeByDefault>
             </activation>
             <repositories>
                 <repository>
@@ -20,16 +27,16 @@ Bcozy is using the maven toolchain. All dependencies are deployed at the central
                     <url>https://oss.sonatype.org/content/groups/public/</url>
                     <releases>
                         <enabled>true</enabled>
-                        <updatePolicy>interval:60</updatePolicy>
+                        <updatePolicy>daily</updatePolicy>
                     </releases>
                     <snapshots>
                         <enabled>true</enabled>
-                        <updatePolicy>always</updatePolicy>
+                        <updatePolicy>interval:60</updatePolicy>
                     </snapshots>
                 </repository>
             </repositories>
-        </profile>		
-	</profiles>
+        </profile>
+    </profiles>
 <!-- ... -->
 </settings>
 ```
