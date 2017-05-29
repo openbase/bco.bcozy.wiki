@@ -21,6 +21,7 @@
 * [[Developer Manual]]
 * [[IDE Setup]]
 * [[Frameworks]]
+* [[JavaFX Debug Tools]]
 
 ### Contribution
 * Feel free to report [new Issues](https://github.com/openbase/bco.bcozy/issues/new)!
