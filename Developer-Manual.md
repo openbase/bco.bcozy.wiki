@@ -4,7 +4,7 @@ The program structure, several elements and implementation details are explained
 
 The following image displays a full class diagram of every class that is implemented.
 
-[ ![Complete Class Diagram](https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/class_diagram_full.png)]
+[![Complete Class Diagram (https://github.com/DivineCooperation/bco.bcozy/blob/master/prototyping/class_diagram_full.png)]
 (https://raw.githubusercontent.com/openbase/bco.bcozy/master/prototyping/class_diagram_full.png)
 
 # Overall layout
