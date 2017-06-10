@@ -19,6 +19,9 @@
 
 ## External Libraries
 
+* http://www.jfoenix.com
+  *  JavaFX Material Design Elements
+  *  ExampleCode https://github.com/jfoenixadmin/JFoenix
 * http://www.guigarage.com/2014/11/responsive-design-javafx/
 * http://www.guigarage.com/javafx-themes/flatter/
 * http://fxexperience.com/controlsfx/
