@@ -1,6 +1,6 @@
 # Development
 
-* Scene Builder 
+* Scene Builder "Drag & Drop, Rapid Application Development"
   * http://gluonhq.com/products/scene-builder/#download
 
 # Debug
