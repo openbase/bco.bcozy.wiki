@@ -73,3 +73,63 @@ Units with optional interaction are e.g. _colorable light_ and _temperature cont
 
 # Info bar
 The info bar at the bottom of the GUI is providing further information of objects that the user is pointing at. For example the name of a room or an area is shown if you hover above it.
+
+---
+
+Additions to the Wiki
+
+---
+
+# Main Menu
+
+## Login
+
+> Addition to [How to log in as a user](https://github.com/openbase/bco.bcozy/wiki/User-Manual#How-to-log-in-as-a-user): Mention default admin account (admin/admin)
+
+## Logout
+
+> Obviously. But does this need an extra heading?
+
+# Settings Menu (top right)
+
+> What can we see after clicking the settings icon?
+> Describe in short what the tabs do
+> (Currently) can be used to access the settings menu which allows you to adjust your account information and preferences, and as an administrator change user and group permissions or register new users. 
+
+## Change User Information and Settings
+
+> What do we see?
+> Change Username, fore- and last name, etc. 
+> (Remove account if implemented)
+
+## Change user and group permissions
+
+> What can we see?
+> Describe tabs of table view in short.
+
+### Type
+
+> What is a type?
+> Groups a couple of units together.
+> We'd basically only explain that we can expand a type by click and double click to see its units.
+
+### Units
+
+> What is a unit?
+> Anything. :-)
+> We basically change permissions on units.
+>
+> What happens when we select a unit? 
+> What do we see now?
+> Describe Usergroups / Permissions
+> Usergroups: A group consists of users and grants them permissions to a unit. A group has permissions. All users in that group has the permissions that the group has. This seems to be obvious, but might need explanation nevertheless.
+> Permissions: Describes things that users can do with a unit
+> 1. Read
+> 2. Write
+> 3. Access
+>
+> How can we grant permissions? -> Check boxes and save or add a particular user to a group that already has permissions.
+> Describe dropdown menu, checkboxes and Save button
+> How can we revoke permissions? -> Uncheck boxes and save or remove a particular user from a group.
+
+### 
