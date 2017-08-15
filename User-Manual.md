@@ -88,7 +88,7 @@ Additions to the Wiki
 
 ## Logout
 
-> Obviously. But does this need an extra heading?
+> Obviously. But does this need an extra section?
 
 # Settings Menu (top right)
 
