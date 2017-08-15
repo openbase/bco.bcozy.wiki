@@ -84,7 +84,7 @@ Additions to the Wiki
 
 ## Login
 
-> Addition to [How to log in as a user](https://github.com/openbase/bco.bcozy/wiki/User-Manual#How-to-log-in-as-a-user): Mention default admin account (admin/admin)
+> Addition to [How to log in as a user](https://github.com/openbase/bco.bcozy/wiki/User-Manual#how-to-log-in-as-a-user): Mention default admin account (admin/admin)
 
 ## Logout
 
@@ -92,44 +92,62 @@ Additions to the Wiki
 
 # Settings Menu (top right)
 
-> What can we see after clicking the settings icon?
-> Describe in short what the tabs do
-> (Currently) can be used to access the settings menu which allows you to adjust your account information and preferences, and as an administrator change user and group permissions or register new users. 
+> - What can we do in the settings?
+>     - (Currently) can be used to access the settings menu which allows you to adjust your account information and preferences, and as an administrator change user and group permissions or register new users. 
+> - What can we see after clicking the settings icon?
+>     - Describe in short what the tabs do
 
 ## Change User Information and Settings
 
-> What do we see?
-> Change Username, fore- and last name, etc. 
-> (Remove account if implemented)
+> - What can we do here?
+>     - Change Username, fore- and last name, etc. 
+>     - (Remove account if implemented)
+> - What do we see?
+>     - How does the formula save? (Not the usual save button, but click on the pencils)
 
 ## Change user and group permissions
 
-> What can we see?
-> Describe tabs of table view in short.
+> - What can we do here? 
+>     - Change user and group permissions.
+> - What can we see?
+>     - Describe tabs of table view in short.
 
 ### Type
 
-> What is a type?
-> Groups a couple of units together.
-> We'd basically only explain that we can expand a type by click and double click to see its units.
+> - What is a type?
+>     - Groups a couple of units together.
+> - We'd basically only explain that we can expand a type by click and double click to see its units.
 
 ### Units
 
-> What is a unit?
-> Anything. :-)
-> We basically change permissions on units.
+> - What is a unit?
+>     - Anything. :-)
+>     - We basically change permissions on units.
 >
-> What happens when we select a unit? 
-> What do we see now?
-> Describe Usergroups / Permissions
-> Usergroups: A group consists of users and grants them permissions to a unit. A group has permissions. All users in that group has the permissions that the group has. This seems to be obvious, but might need explanation nevertheless.
-> Permissions: Describes things that users can do with a unit
-> 1. Read
-> 2. Write
-> 3. Access
->
-> How can we grant permissions? -> Check boxes and save or add a particular user to a group that already has permissions.
-> Describe dropdown menu, checkboxes and Save button
-> How can we revoke permissions? -> Uncheck boxes and save or remove a particular user from a group.
+> - What happens when we select a unit? 
+> - What do we see now?
+>     - Describe Usergroups / Permissions
+>     - Usergroups: A group consists of users and grants them permissions to a unit. A group has permissions. All users in that group has the permissions that the group has. This seems to be obvious, but might need explanation nevertheless.
+>     - Permissions: Describes things that users can do with a unit
+>         - Read
+>         - Write
+>         - Access
 
-### 
+### Grant or revoke permissions
+
+> - How can we grant permissions?
+>     - Check boxes and press save or add a particular user to a group that already has permissions.
+> - Describe dropdown menu, checkboxes and Save button
+> - How can we revoke permissions?
+>     - Uncheck boxes and press save or remove a particular user from a group.
+
+## Registration
+
+> - What can we do?
+>     - Register a new user
+> - What can we not do? 
+>     - Register a client -> input wiki link to client registration
+> - What do we see?
+>     - First/lastname fields not necessary to describe, but maybe usergroups, admin checkbox, register button
+> - How do we know which fields are required?
+> - What happens if we input something wrong? Or when the server had an error?
