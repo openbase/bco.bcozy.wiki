@@ -6,8 +6,8 @@ On the start-up of BCozy the connections to your smarthome is initialized. Durin
 After successfully initializing BCozy the GUI with its elements should be visible and if available a room plan might be loaded into the view. 
 
 # Description of GUI Elements
-The GUI is separated into three main parts. Additionally to these there, there are small bars on top and on the bottom of the interface. The upper bar is designed to show the current time to the user and the lower bar to show some extra information related to the current mouse or touch reference explained in the info bar chapter.
-The main part of the GUI is the room plan that is located in the middle of the screen. Actually it is covering the whole interface, so it seems that the two menus on the left and on the right side are floating on top of it. These two menus are the main menu on the left side and the Unit-control menu on the right side. 
+The GUI is separated into three main parts. Additionally, there are small bars on top and on the bottom of the interface. The upper bar is designed to show the current time to the user and the lower bar to show some extra information related to the current mouse or touch reference explained in the info bar chapter.
+The main part of the GUI is the room plan that is located in the middle of the screen. Actually it is covering the whole interface, so it seems like the two menus on the left and on the right side are floating on top of it. The two menus are the main menu on the left side and the Unit-control menu on the right side. 
 The GUI is designed to be controlled by a mouse or by a simple touchscreen interface. Therefore most of the actions are click based and do not require a keyboard.
 
 ![GUI Overview](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_overview.png)
@@ -15,9 +15,19 @@ The GUI is designed to be controlled by a mouse or by a simple touchscreen inter
 # Location navigation
 The biggest part of the GUI is the room plan. Once it is loaded, the current plan is shown as a 2D map of the environment. Different aspects of the plan are visualized in different shapes and grey shades. Solid walls consist of a bright white border and are painted in a bright grey. Windows that are placed within walls are slightly cross-striped with different grey tones. Doors that can be opened have the same background color as a room and have hatched outlines. Areas within a room are highlighted with a slightly brighter grey.
 
-One idea for further developments is to show different kind of room plans in the GUI. An examples might be a temperature heatmap of the area. To switch between this views there is a select button in the bottom right corner of the location view which pops the different options up by clicking on it.
+Bcozy provides three different view modes for different purposes. The _default_ view shows the room plan and contains control elements for lamps. For every room there is one lightbulb-shaped button that controls all the light units in the room. If a room is selected, additional buttons are displayed: For every lamp in the selected room there is one control button. In both cases, a simple click on the lightbulb switches the light on or off. A right click opens an additional control element, if the light unit is a colorable light. It contains a color wheel and a rectangle for the hue selection. One more right click closes the color selectors.
+
+![Control colorable lights on location plan](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_colorwheel.png) 
+
+If lamps are on the exact same position, a button appears that groups these units. 
+
+Additionally to the default view, Bcozy can display two more view. To switch between these views there is a select button in the bottom right corner of the location view which pops up the different options when it is clicked.
 
 ![Change view options](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_view_change.png) 
+
+The couch symbol is connected to the default view. The thermometer opens the _maintenance layer_. It gives an overview over all maintenance-related units, namely batteries, tamper detectors, temperature sensors and smoke detectors. Here all units are displayed that have a defined position. The display is not dependent on the selected room, all units are visible, whether their room is selected or not.
+
+The _editing layer_ can be opened with a click on the eye symbol. It displays all units from all rooms of all types, given they have a position and a defined symbol. Some units might not be visible if their type is not implemented yet. 
 
 ## Room plan interaction
 There are several ways to interact with the room plan. Single rooms can be marked by a simple click on them. After a room is selected it is possible to also click on one of its areas within the room to select. There is a visible feedback while you hover with the pointer over a room or area to visualize which one you are about to click.
