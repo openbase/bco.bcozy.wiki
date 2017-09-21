@@ -15,7 +15,24 @@ The GUI is designed to be controlled by a mouse or by a simple touchscreen inter
 # Location navigation
 The biggest part of the GUI is the room plan. Once it is loaded, the current plan is shown as a 2D map of the environment. Different aspects of the plan are visualized in different shapes and grey shades. Solid walls consist of a bright white border and are painted in a bright grey. Windows that are placed within walls are slightly cross-striped with different grey tones. Doors that can be opened have the same background color as a room and have hatched outlines. Areas within a room are highlighted with a slightly brighter grey.
 
-Bcozy provides three different view modes for different purposes. The _default_ view shows the room plan and contains control elements for lamps. 
+Bcozy provides three different view modes for different purposes. 
+
+Additionally to the default view, Bcozy can display two more views. To switch between these views there is a select button in the bottom right corner of the location view which pops up the different options when it is clicked.
+
+![Change view options](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_view_change.png) 
+
+The couch symbol is connected to the default view. The thermometer opens the _maintenance layer_. It gives an overview over all maintenance-related units, namely batteries, tamper detectors, temperature sensors and smoke detectors. Here all units are displayed that have a defined position. The display is not dependent on the selected room, all units are visible, whether their room is selected or not.
+
+The _editing layer_ can be opened with a click on the eye symbol. It displays all units from all rooms of all types, given they have a position and a defined symbol. Some units might not be visible if their type is not implemented yet. In future versions of Bcozy this layer is supposed to allow a re-positioning of the units.
+
+![Editing layer](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_editinglayer.png) 
+
+## Room plan interaction
+There are several ways to interact with the room plan. Single rooms can be marked by a simple click on them. After a room is selected it is possible to also click on one of its areas within the room to select. There is a visible feedback while you hover with the pointer over a room or area to visualize which one you are about to click.
+The whole floor plan can be moved by simple actions. First there is the option to zoom in and out of the plan by simply using the scroll wheel of the mouse input or by using the equivalent touch gesture. To move the plan to a certain direction you have to click and hold on a point of the plan and just drag it over the surface. There is also the option to automatically center and zoom into a room or a certain area by double-clicking on it. A double-click outside the floor plan adjusts the view to the complete view again.
+
+## Controlling units on the location plan
+The _default_ view shows the room plan and contains control elements for lamps. 
 
 ![Control lights on location plan](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_lightbuttons.png) 
 
@@ -30,20 +47,6 @@ This kind of grouping is only applied on this layer.
 
 ![Grouped light button expanded](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_groupedlamp_extended.png)
 
-
-Additionally to the default view, Bcozy can display two more views. To switch between these views there is a select button in the bottom right corner of the location view which pops up the different options when it is clicked.
-
-![Change view options](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_view_change.png) 
-
-The couch symbol is connected to the default view. The thermometer opens the _maintenance layer_. It gives an overview over all maintenance-related units, namely batteries, tamper detectors, temperature sensors and smoke detectors. Here all units are displayed that have a defined position. The display is not dependent on the selected room, all units are visible, whether their room is selected or not.
-
-The _editing layer_ can be opened with a click on the eye symbol. It displays all units from all rooms of all types, given they have a position and a defined symbol. Some units might not be visible if their type is not implemented yet. In future versions of Bcozy this layer is supposed to allow a re-positioning of the units.
-
-![Change view options](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_gui_editinglayer.png) 
-
-## Room plan interaction
-There are several ways to interact with the room plan. Single rooms can be marked by a simple click on them. After a room is selected it is possible to also click on one of its areas within the room to select. There is a visible feedback while you hover with the pointer over a room or area to visualize which one you are about to click.
-The whole floor plan can be moved by simple actions. First there is the option to zoom in and out of the plan by simply using the scroll wheel of the mouse input or by using the equivalent touch gesture. To move the plan to a certain direction you have to click and hold on a point of the plan and just drag it over the surface. There is also the option to automatically center and zoom into a room or a certain area by double-clicking on it. A double-click outside the floor plan adjusts the view to the complete view again.
 
 # Main Menu
 On the left side of the interface the main menu is placed. The menu has two different appearances. These are the expanded standard view where every element is fully shown and the retracted view where just the icons of the menu sections are still visible to have a wider view of the floor plan.
