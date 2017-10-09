@@ -69,15 +69,67 @@ To log in as a user you must first click on the login button placed in the login
 
 ![Logged in view](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_3.png)
 
-## How to switch a theme
-To switch the theme to another defined theme you must click on the theme pull down menu and just select the theme that should be active. 
+
+# The Settings Menu
+If you want to change any settings regarding the appearance of Bcozy itself (e.g. theme or language) or change the settings of a user account or any other unit, you need to open the settings menu. 
+This can be accessed through a button at the top right corner of your screen. (tbd: image)
+
+## Changing your own user data 
+When logged in as a normal user (not admin) the settings menu will only offer you a single pane. This one allows you to modify your own data, the appearance of Bcozy and your password.  
+Any data you might already have provided to Bcozy will be displayed inside the input fields which will not be modifiable at first. To change any of this data just click the pencil icon inside the corresponding input field. The icon will change to display a floppy disk and you will be allowed to modify (or initially provide) the data. 
+To save, just click the floppy disk icon. (tbd: images)
+
+### How to switch a theme
+To switch the theme to another defined theme you have to click on the theme pull down menu and just select the theme that should be active. 
 
 ![Switch theme menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_3.png)
 
-## How to switch the language
-To switch the language to another defined language you can click on the theme pull down menu and just select the language that should be active.
+### How to switch the language
+To switch the language to another defined language you can click on the language pull down menu and just select the language that should be active.
 
 ![Switch language menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_2.png)
+
+
+### How to change the password
+Your password can be changed by expanding the _Change Password Panel_ by clicking on its label. 
+This will provide you with three input fields where you will have to enter your old password at first and your new password twice afterwards. 
+Clicking the save button will save your new password if the following conditions apply: 
+* Your old password must match the actual password that is currently set for your account
+* The new password must have been entered identically twice 
+
+(new conditions might follow in the future) 
+
+The user interface will inform you wether or not the change was successful. 
+
+## Administration Settings
+Opening the settings menu logged in as an Admin will provide you with two additional tabs. One to adjust access rights on units and one to manage user accounts. 
+
+### How to adjust access rights on units
+To change access rights on units open the _Access Rights_ tab. It will display a table listing all available units. A search field at the top of the window will help you to easily find whichever unit you are looking for. Selecting a unit inside the table will open another table displaying which authorization groups have which permissions on this unit. You can select an authorization group using the dropdown menu and specify access rights for the selected unit. 
+Clicking the save button will save your selection and the user interface will inform you wether or not it was successful. (tbd: change permission pane and add images)
+
+### How to manage user accounts
+To manage user accounts, e.g. create a new account, change data of an existing account or delete one, open the _Administration_ tab. Open the _User Management_ panel by clicking on its label. In the dropdown menu you can either choose _new user_ to create a new account or choose an existing username to display the corresponding data. 
+
+When creating a new account you will have to provide all necessary data, including: 
+* Username
+* First and Lastname
+* E-Mail Adress
+* Password
+
+you can optionally also provide a telephone number and authorization groups to add the new user to. (tbd: Authorization Groups may change) 
+Furthermore you can declare the new user to be an admin by selecting the _admin_ checkbox or declare him an occupant of the apartment by selecting the _occupant_ checkbox. 
+The user interface will inform you if you missed a mandatory field. 
+
+Choosing an existing user in this dropdown will display all his available data. You can simply modify them and hit the save button to finish. To delete a user, choose the _delete user_ button. You will be prompted to verify that you really want to remove the user. 
+If you are sure click ok. **This cannot be undone!** (tdb: images!)
+
+### How to Manage Authorization Groups
+If you would like to add or remove a authorization group or manage the users inside those, open the _Administration_ tab. Now expand the _Authorization Groups_ pane. 
+You will find a list of all available authorization groups. Selecting a certain group inside this table will open a list of users inside this group. A user can be removed from a group by clicking the litte remove icon beside the corresponding username. 
+To add a new user to a group, select its username in the dropdown and click the _Add User_ button. 
+Groups can be deleted the same way as users - simply click the remove icon beside the group to be deleted. 
+Adding a new authorization group can be achieved by entering the desired name and clicking the _Save_ button. The name must not be identical to an already existing authorization group. (tbd: images)   
 
 # Unit Control Menu
 To interact with the smart home system, the right menu should be used. In this menu all currently available bco units can be found to get information about the current state or to manipulate the smart home. In the following an explanation is given on how to interact with the units and which information the units provide.
@@ -114,20 +166,6 @@ Additions to the Wiki
 
 > Obviously. But does this need an extra section?
 
-# Settings Menu (top right)
-
-> - What can we do in the settings?
->     - (Currently) can be used to access the settings menu which allows you to adjust your account information and preferences, and as an administrator change user and group permissions or register new users. 
-> - What can we see after clicking the settings icon?
->     - Describe in short what the tabs do
-
-## Change User Information and Settings
-
-> - What can we do here?
->     - Change Username, fore- and last name, etc. 
->     - (Remove account if implemented)
-> - What do we see?
->     - How does the formula save? (Not the usual save button, but click on the pencils)
 
 ## Change user and group permissions
 
@@ -167,11 +205,5 @@ Additions to the Wiki
 
 ## Registration
 
-> - What can we do?
->     - Register a new user
 > - What can we not do? 
 >     - Register a client -> input wiki link to client registration
-> - What do we see?
->     - First/lastname fields not necessary to describe, but maybe usergroups, admin checkbox, register button
-> - How do we know which fields are required?
-> - What happens if we input something wrong? Or when the server had an error?
