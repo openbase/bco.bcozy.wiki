@@ -61,33 +61,37 @@ To visualise the current state of connection two different icons are shown. Thes
 ![Connection state icons](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_connection_icons.png)
 
 ## How to log in as a user 
-To log in as a user you must first click on the login button placed in the login area. Afterwards a common login screen is visible where the username and password must be typed in. Afterwards click on the login button. If you want to cancel the login process just click on the back button in the top right corner. If you want to log out the current user click on the logout button. 
+To log in as a user you must simply provide a username und password inside the login area. Afterwards click on the login button. If you want to log out the current user click on the logout button. 
 
-![Login button](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_1.png) 
-
-![Login interface ](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_2.png) 
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_login.png" alt="Login interface" width="343"/>
 
 ![Logged in view](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_login_3.png)
 
-
 # The Settings Menu
 If you want to change any settings regarding the appearance of Bcozy itself (e.g. theme or language) or change the settings of a user account or any other unit, you need to open the settings menu. 
-This can be accessed through a button at the top right corner of your screen. (tbd: image)
+This can be accessed through a button at the top right corner of your screen. 
+
+![Settings Menu](https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_settingsmenu.png) 
+
 
 ## Changing your own user data 
 When logged in as a normal user (not admin) the settings menu will only offer you a single pane. This one allows you to modify your own data, the appearance of Bcozy and your password.  
 Any data you might already have provided to Bcozy will be displayed inside the input fields which will not be modifiable at first. To change any of this data just click the pencil icon inside the corresponding input field. The icon will change to display a floppy disk and you will be allowed to modify (or initially provide) the data. 
-To save, just click the floppy disk icon. (tbd: images)
+To save, just click the floppy disk icon. 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_settings_1.png" alt="User Settings" width="800" />
+ 
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_settings_2.png" alt="User Settings Modified" width="800" />
 
 ### How to switch a theme
 To switch the theme to another defined theme you have to click on the theme pull down menu and just select the theme that should be active. 
 
-![Switch theme menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_3.png)
+<img src="https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_theme_selection.png" alt="Switch theme menu" width="800" />
 
 ### How to switch the language
 To switch the language to another defined language you can click on the language pull down menu and just select the language that should be active.
 
-![Switch language menu](https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_settings_2.png)
+<img src="https://github.com/openbase/bco.bcozy/blob/master/prototyping/bcozy_language_selection.png" alt="Switch language menu" width="800" />
 
 
 ### How to change the password
@@ -100,6 +104,9 @@ Clicking the save button will save your new password if the following conditions
 (new conditions might follow in the future) 
 
 The user interface will inform you wether or not the change was successful. 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_password_change.png" alt="Change Password interface" width="800" />
+
 
 ## Administration Settings
 Opening the settings menu logged in as an Admin will provide you with two additional tabs. One to adjust access rights on units and one to manage user accounts. 
@@ -121,15 +128,26 @@ you can optionally also provide a telephone number and authorization groups to a
 Furthermore you can declare the new user to be an admin by selecting the _admin_ checkbox or declare him an occupant of the apartment by selecting the _occupant_ checkbox. 
 The user interface will inform you if you missed a mandatory field. 
 
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_user_administration.png" alt="Add New User Interface" width="800" />
+
+
 Choosing an existing user in this dropdown will display all his available data. You can simply modify them and hit the save button to finish. To delete a user, choose the _delete user_ button. You will be prompted to verify that you really want to remove the user. 
-If you are sure click ok. **This cannot be undone!** (tdb: images!)
+If you are sure click ok. **This cannot be undone!** 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_user_administration_userSelected.png" alt="Change Existing User Interface" width="800" />
+
 
 ### How to Manage Authorization Groups
 If you would like to add or remove a authorization group or manage the users inside those, open the _Administration_ tab. Now expand the _Authorization Groups_ pane. 
 You will find a list of all available authorization groups. Selecting a certain group inside this table will open a list of users inside this group. A user can be removed from a group by clicking the litte remove icon beside the corresponding username. 
 To add a new user to a group, select its username in the dropdown and click the _Add User_ button. 
 Groups can be deleted the same way as users - simply click the remove icon beside the group to be deleted. 
-Adding a new authorization group can be achieved by entering the desired name and clicking the _Save_ button. The name must not be identical to an already existing authorization group. (tbd: images)   
+Adding a new authorization group can be achieved by entering the desired name and clicking the _Save_ button. The name must not be identical to an already existing authorization group. 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_usergroups_1.png" alt="Authorization Groups Interface" width="800" />
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_usergroups_2.png" alt="Authorization Groups Interface Detailed" width="800" />
+  
 
 # Unit Control Menu
 To interact with the smart home system, the right menu should be used. In this menu all currently available bco units can be found to get information about the current state or to manipulate the smart home. In the following an explanation is given on how to interact with the units and which information the units provide.
