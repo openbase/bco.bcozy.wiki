@@ -112,8 +112,23 @@ The user interface will inform you wether or not the change was successful.
 Opening the settings menu logged in as an Admin will provide you with two additional tabs. One to adjust access rights on units and one to manage user accounts. 
 
 ### How to adjust access rights on units
-To change access rights on units open the _Access Rights_ tab. It will display a table listing all available units. A search field at the top of the window will help you to easily find whichever unit you are looking for. Selecting a unit inside the table will open another table displaying which authorization groups have which permissions on this unit. You can select an authorization group using the dropdown menu and specify access rights for the selected unit. 
-Clicking the save button will save your selection and the user interface will inform you wether or not it was successful. (tbd: change permission pane and add images)
+All devices that can be controlled via Bcozy are called units. So are rooms, areas - basically everything inside Bcozy is a unit. Access rights determine what users can see and do inside Bcozy and which devices they can control.
+To change access rights on units open the _Access Rights_ tab. It will display a table listing all available units. Those are grouped by their type, to see all units inside a group simply click on it to expand the view. A search field at the top of the window will help you to easily find whichever unit you are looking for. 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/accessrights_pane.png" alt="Access Rights Interface" width="800" />
+
+Selecting a unit inside the table will open another table displaying a list of all available authorization groups and their rights on this unit. The first row contains a dropdown menu over which an owner can be chosen for this unit. <i>Other</i> is not a group but defines the rights for all users that do NOT belong to any other groups that have rights on this unit. 
+To define rights select or deselect the corresponding checkboxes. 
+
+<img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/accessrights_pane_detail.png" alt="Access Rights Interface Detail" width="800" />
+
+Read: You can see the status of the unit (e.g. if it is turned on or off)
+
+Write: You can change the state of the unit.
+
+Access: TODO.
+
+Clicking the save button will save your selection and the user interface will inform you wether or not it was successful. 
 
 ### How to manage user accounts
 To manage user accounts, e.g. create a new account, change data of an existing account or delete one, open the _Administration_ tab. Open the _User Management_ panel by clicking on its label. In the dropdown menu you can either choose _new user_ to create a new account or choose an existing username to display the corresponding data. 
