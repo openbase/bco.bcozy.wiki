@@ -122,27 +122,15 @@ To define rights select or deselect the corresponding checkboxes.
 
 <img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/accessrights_pane_detail.png" alt="Access Rights Interface Detail" width="800" />
 
-|       | Units  | Locations |
+*Units*
+
+|       | False  | True |
 | ------| ------------- | ------------- |
-|Read   |     |   |
-|Write  |   |   |
-|Access |   |   |
+|Read   | unit invisible | get unit listed, Can look into the location and list the internal units  |
+|Write  | deny unit configuration  |  Change permissions and change further unit properties  |
+|Access | control unit  | You can manipulate the unit state (e.g. switching on a light)  |
 
-
-
- 
-
-
-
-
-Read: You can see the status of the unit (e.g. if it is turned on or off)
-
-
-
-
-Write: You can change the state of the unit.
-
-Access: TODO.
+If the permissions of a unit are not defined the permissions of the parent location are used instead.
 
 Clicking the save button will save your selection and the user interface will inform you wether or not it was successful. 
 
