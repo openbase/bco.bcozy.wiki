@@ -122,7 +122,23 @@ To define rights select or deselect the corresponding checkboxes.
 
 <img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/accessrights_pane_detail.png" alt="Access Rights Interface Detail" width="800" />
 
+|       | Units  | Locations |
+| ------| ------------- | ------------- |
+|Read   |     |   |
+|Write  |   |   |
+|Access |   |   |
+
+
+
+ 
+
+
+
+
 Read: You can see the status of the unit (e.g. if it is turned on or off)
+
+
+
 
 Write: You can change the state of the unit.
 
@@ -139,7 +155,7 @@ When creating a new account you will have to provide all necessary data, includi
 * E-Mail Adress
 * Password
 
-you can optionally also provide a telephone number and authorization groups to add the new user to. (tbd: Authorization Groups may change) 
+you can optionally also provide a telephone number and authorization groups to add the new user to.
 Furthermore you can declare the new user to be an admin by selecting the _admin_ checkbox or declare him an occupant of the apartment by selecting the _occupant_ checkbox. 
 The user interface will inform you if you missed a mandatory field. 
 
