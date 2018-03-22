@@ -122,13 +122,38 @@ To define rights select or deselect the corresponding checkboxes.
 
 <img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/accessrights_pane_detail.png" alt="Access Rights Interface Detail" width="800" />
 
+# Permission Types and Their Meaning
+
+This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
+
+**Location Permissions**
+|   | Unix Directories | BCO Locations  |
+| - |:------------:| :-----:|
+| R | read content | read internal unit configs |
+| W | write        | change configuration |
+| X | access       | change status/apply actions & see internal unit ids |
+
+**Unit Permissions**
+|   | Unix Files | BCO Units                        |
+| - |:-------:| :-------------------------: |
+| R | read    | read status                 |
+| W | write   | change configuration        |
+| X | execute | change status/apply actions |
+
+## Read
+
+Read permission allows the user or client to see the status of a unit e.g. if a light is turned on. If a user has write or access permission he should also have read permission.
+
+## Write
+
+Write permission grants a user write access on a given unit. This means the user is allowed to change the configuration of a unit like its label or accessibility. Having write permission does not imply automatic access permission.
+
+## Access
+
+Access permission grants the user the ability to use units. For example, with access permission for a light bulb a user can switch it on and off. Having access permission does not imply automatic write permission.
 *Units*
 
-|       | False  | True |
-| ------| ------------- | ------------- |
-|Read   | unit invisible | get unit listed, Can look into the location and list the internal units  |
-|Write  | deny unit configuration  |  Change permissions and change further unit properties  |
-|Access | control unit  | You can manipulate the unit state (e.g. switching on a light)  |
+## General
 
 If the permissions of a unit are not defined the permissions of the parent location are used instead.
 
@@ -154,7 +179,6 @@ Choosing an existing user in this dropdown will display all his available data. 
 If you are sure click ok. **This cannot be undone!** 
 
 <img src="https://github.com/openbase/bco.bcozy/blob/wiki/prototyping/bcozy_user_administration_userSelected.png" alt="Change Existing User Interface" width="800" />
-
 
 ### How to Manage Authorization Groups
 If you would like to add or remove a authorization group or manage the users inside those, open the _Administration_ tab. Now expand the _Authorization Groups_ pane. 
