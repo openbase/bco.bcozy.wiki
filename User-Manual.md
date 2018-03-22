@@ -127,6 +127,7 @@ To define rights select or deselect the corresponding checkboxes.
 This section describes the differences of read, write, and access permissions and their implications on the user's or client's actions. The implications of the permissions are oriented towards and thus very similar to those of the standard Unix permissions. 
 
 **Location Permissions**
+
 |   | Unix Directories | BCO Locations  |
 | - |:------------:| :-----:|
 | R | read content | read internal unit configs |
@@ -134,6 +135,7 @@ This section describes the differences of read, write, and access permissions an
 | X | access       | change status/apply actions & see internal unit ids |
 
 **Unit Permissions**
+
 |   | Unix Files | BCO Units                        |
 | - |:-------:| :-------------------------: |
 | R | read    | read status                 |
